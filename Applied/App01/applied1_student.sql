@@ -188,4 +188,4 @@ INSERT INTO student (
     'Brier.Kilgour@student.monash.edu'
 );
 
-COMMIT;
+COMMIT; 
