@@ -2,9 +2,9 @@
 FIT3171 Applied 1
 applied1_student.sql
 
-student id:
-student name:
-last modified date:
+student id: 33524378
+student name: Tan Yan Yi
+last modified date: 3/03/2025
 
 */
 
