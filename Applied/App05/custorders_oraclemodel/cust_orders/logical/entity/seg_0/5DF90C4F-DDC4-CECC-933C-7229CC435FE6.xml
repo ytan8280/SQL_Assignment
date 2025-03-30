@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5DF90C4F-DDC4-CECC-933C-7229CC435FE6" name="ORDERS">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-30 23:49:31 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="order_no" id="9F8C1B19-D2DE-3B6C-22D3-CA9D375EA40A">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-30 23:49:45 UTC</createdTime>
+<commentInRDBMS><![CDATA[primary key - order number]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="order_date" id="C576BAC6-4287-A0C6-D018-9DCD123593F6">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-30 23:51:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[order date]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cust_no" id="DBA1C68A-33B9-2DD3-1CEA-925270FB7983">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-30 23:52:22 UTC</createdTime>
+<commentInRDBMS><![CDATA[primary key for the customer - customer id]]></commentInRDBMS>
+<generatorID>8181575F-D0AD-0D08-C2F7-4C0BFDF8A5CB</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<referedAttribute>2A7AAC9D-5024-9A17-C885-1B98EAC1F20D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FFBDFC6A-1F95-2A81-A74C-00E993007EE7" name="ORDERS PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-30 23:50:55 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9F8C1B19-D2DE-3B6C-22D3-CA9D375EA40A</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
