@@ -5,12 +5,24 @@
 <createdTime>2025-03-30 23:25:39 UTC</createdTime>
 <autoRoute>false</autoRoute>
 <boxInbox>true</boxInbox>
-<showLegend>false</showLegend>
-<showLabels>false</showLabels>
+<showLegend>true</showLegend>
+<showLabels>true</showLabels>
 <showRelAttributes>false</showRelAttributes>
 <gridEnabled>false</gridEnabled>
 <showGrid>false</showGrid>
 <diagramColor>-1</diagramColor>
 <display>false</display>
-<notation>1</notation>
+<notation>2</notation>
+<showAllDetails>false</showAllDetails>
+<showElements>true</showElements>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="A4E07B65-833B-A1B7-940D-FE50FB47EA1A" otype="Entity" vid="25F98076-9126-06DC-B318-67C6A9B83910">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="48" y="175" width="248" height="127"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.TVLegend" oid="E2162A92-C75E-205F-E4EE-C791ADCA1310" otype="Legend" vid="8C7EA0E1-E6D4-D5E5-E36D-1D4974C10E6D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="10" y="10" width="232" height="135"/>
+</OView>
+</objectViews>
 </Diagram>
