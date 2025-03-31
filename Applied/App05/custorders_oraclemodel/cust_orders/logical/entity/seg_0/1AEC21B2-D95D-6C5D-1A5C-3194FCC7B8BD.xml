@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1AEC21B2-D95D-6C5D-1A5C-3194FCC7B8BD" name="PRODUCT">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:01:24 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="prod_no" id="237218B9-3BEE-AD6C-FC80-8560DBA0953D">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:01:43 UTC</createdTime>
+<commentInRDBMS><![CDATA[product number]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prod_desc" id="21F83423-54F0-F689-340E-D77FAFFA9828">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:02:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[product description]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prod_unitprice" id="E5C133D8-0061-8A53-727F-311680FC4421">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:02:49 UTC</createdTime>
+<commentInRDBMS><![CDATA[product unit price]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pcat_id" id="26F607E6-0FD0-1C15-DFB2-9AD423C1A26C">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:21:38 UTC</createdTime>
+<commentInRDBMS><![CDATA[product category id]]></commentInRDBMS>
+<generatorID>A2EA8980-3EC4-5062-EC67-AE601E9CEC8C</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<referedAttribute>F0AA3407-E92A-86DA-7699-F881B23B653F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="DB11FF0F-5CAC-C2C9-9D84-22320ABC69E5" name="PRODUCT PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:01:55 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>237218B9-3BEE-AD6C-FC80-8560DBA0953D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

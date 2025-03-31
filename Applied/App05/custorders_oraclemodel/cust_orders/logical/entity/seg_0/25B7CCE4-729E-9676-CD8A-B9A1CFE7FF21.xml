@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="25B7CCE4-729E-9676-CD8A-B9A1CFE7FF21" name="ORDERLINE">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-30 23:58:50 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ol_qytordered" id="63D2BBFE-27B5-CD42-B794-74D74BE92767">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-30 23:58:59 UTC</createdTime>
+<commentInRDBMS><![CDATA[Orderline quantity ordered]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ol_lineprice" id="A480F2FC-F53C-E4F3-6AC4-C85CF6864B0C">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:00:22 UTC</createdTime>
+<commentInRDBMS><![CDATA[Orderline price]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="order_no" id="2EAEA39E-E36F-439E-5459-3C752672E89C">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:04:10 UTC</createdTime>
+<commentInRDBMS><![CDATA[primary key - order number]]></commentInRDBMS>
+<generatorID>72D6A693-E774-CB97-8BD8-AB8085532CA8</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<referedAttribute>9F8C1B19-D2DE-3B6C-22D3-CA9D375EA40A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prod_no" id="99CDAF07-3741-CEE0-4A73-50EB8EAC1C6F">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:05:10 UTC</createdTime>
+<commentInRDBMS><![CDATA[product number]]></commentInRDBMS>
+<generatorID>BDF437A0-375C-6D9E-45C8-15A537EAD3F0</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<referedAttribute>237218B9-3BEE-AD6C-FC80-8560DBA0953D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EEE5F8FD-B727-4D03-9143-C969B5D2967A" name="ORDERLINE PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:04:10 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="3E02316F-F000-82C8-477C-D7E6BC655345" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2EAEA39E-E36F-439E-5459-3C752672E89C</attributeRef>
+<attributeRef>99CDAF07-3741-CEE0-4A73-50EB8EAC1C6F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
