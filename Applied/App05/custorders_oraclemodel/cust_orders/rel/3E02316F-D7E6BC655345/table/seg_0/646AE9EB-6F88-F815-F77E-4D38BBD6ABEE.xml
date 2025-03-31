@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="646AE9EB-6F88-F815-F77E-4D38BBD6ABEE" name="CUSTOMER">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:31:01 UTC</createdTime>
+<generatorID>A4E07B65-833B-A1B7-940D-FE50FB47EA1A</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cust_no" id="CF015706-FBFC-C94C-F18A-59AD2A504A65">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:31:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[primary key for the customer - customer id]]></commentInRDBMS>
+<generatorID>2A7AAC9D-5024-9A17-C885-1B98EAC1F20D</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_name" id="EE1B44E4-0536-BF1D-D0B3-A61E23BE15A4">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:31:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer name]]></commentInRDBMS>
+<generatorID>D2CC0C20-FA3E-9B76-AA11-BBDA868DD939</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_address" id="B9893DCA-BB6D-863F-5479-35347276036C">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:31:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer address]]></commentInRDBMS>
+<generatorID>678C1743-B3D9-7642-13BA-852958AA8A68</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_phone" id="D36EC71C-0744-8154-7544-E3CCB3D21733">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:31:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer phone]]></commentInRDBMS>
+<generatorID>B6CE9059-10FE-149B-973A-696A8F917568</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_level" id="0CB3509E-BC0B-0A89-8A04-5038CFCECF35">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:31:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer level - G - Gold, S - Silver, B - Bronze]]></commentInRDBMS>
+<generatorID>331AC5F2-8932-E63A-2E07-715A4B92CF81</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="Bronze"/>
+<valueDef value="G" description="Gold"/>
+<valueDef value="S" description="Silver"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9B4354C5-9337-6E6F-4674-BB17744EF0B9" name="CUSTOMER_PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-03-31 00:31:01 UTC</createdTime>
+<generatorID>F8B887D1-16C4-69AA-A01E-C5A68678B95F</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CF015706-FBFC-C94C-F18A-59AD2A504A65"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
