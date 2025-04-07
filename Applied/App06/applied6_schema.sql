@@ -1,10 +1,13 @@
+set echo on
+spool applied6_schema_output.txt
+
 /*
 FIT3171 Databases Applied 6
 applied6_schema.sql
 
-student id: 
-student name:
-last modified date:
+student id: 33524378
+student name: Tan Yan Yi
+last modified date: 7/04/2024
 
 */
 
@@ -14,7 +17,9 @@ last modified date:
 --
 -- Place DROP commands at head of schema file
 --
-
+drop table student CASCADE CONSTRAINTS purge;
+drop table unit CASCADE CONSTRAINTS purge;
+drop table enrolment CASCADE CONSTRAINTS purge;
 
 
 -- Create Tables
@@ -41,11 +46,14 @@ COMMENT ON COLUMN student.stu_dob IS
     'Student date of birth';
 
 /* Add STUDENT constraints here */
+ALTER TABLE student ADD CONSTRAINT student_pk PRIMARY KEY ( stu_nbr );
+
+ALTER TABLE student ADD CONSTRAINT check_stu_nbr CHECK ( stu_nbr > 10000000);
 
 /* Add UNIT data types here */
 CREATE TABLE unit (
-    unit_code   ,
-    unit_name   
+    unit_code   CHAR(7) NOT NULL,
+    unit_name   VARCHAR2(50) NOT NULL
 );
 
 COMMENT ON COLUMN unit.unit_code IS
@@ -55,15 +63,19 @@ COMMENT ON COLUMN unit.unit_name IS
     'Unit name';
 
 /* Add UNIT constraints here */
+ALTER TABLE unit ADD CONSTRAINT unit_pk PRIMARY KEY ( unit_code );
+
+ALTER TABLE unit
+    ADD CONSTRAINT unit_uq UNIQUE ( unit_name);
 
 /* Add ENROLMENT attributes and data types here */
 CREATE TABLE enrolment (
-    ,
-    ,
-    ,
-    ,
-    ,
-    
+    stu_nbr          NUMBER(8) NOT NULL,
+    unit_code        CHAR(7) NOT NULL,
+    enrol_year       DATE NOT NULL,
+    enrol_semester   CHAR(1) NOT NULL,
+    enrol_mark       NUMBER(3),
+    enrol_grade      VARCHAR2(2)
 );
 
 COMMENT ON COLUMN enrolment.stu_nbr IS
@@ -85,3 +97,17 @@ COMMENT ON COLUMN enrolment.enrol_grade IS
     'Enrolment grade (letter)';
 
 /* Add ENROLMENT constraints here */
+ALTER TABLE enrolment ADD CONSTRAINT enrolment_pk PRIMARY KEY ( stu_nbr, unit_code, enrol_year, enrol_semester );
+
+ALTER TABLE enrolment ADD CONSTRAINT check_enrol_semester CHECK ( enrol_semester = 1 OR enrol_semester = 2 OR enrol_semester = 3);
+
+ALTER TABLE enrolment
+    ADD CONSTRAINT student_enrolment_fk FOREIGN KEY ( stu_nbr )
+        REFERENCES student ( stu_nbr );
+
+ALTER TABLE enrolment
+    ADD CONSTRAINT unit_enrolment_fk FOREIGN KEY ( unit_code )
+        REFERENCES unit ( unit_code );
+
+spool off
+set echo off
