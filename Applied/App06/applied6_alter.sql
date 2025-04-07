@@ -12,3 +12,22 @@ CREATE TABLE course (
     course_name          VARCHAR2(30) NOT NULL,
     course_totalpoints   NUMBER(3) NOT NULL
 );
+
+alter TABLE course add constraint course_pk PRIMARY KEY (course_code);
+
+CREATE TABLE course_unit (
+    course_code          CHAR(5) NOT NULL,
+    unit_code            CHAR(7) NOT NULL
+);
+
+alter TABLE course_unit add constraint course_unit_pk PRIMARY KEY (course_code, unit_code);
+
+ALTER TABLE course_unit
+    ADD CONSTRAINT course_unit_fk FOREIGN KEY ( course_code )
+        REFERENCES course ( course_code );
+
+ALTER TABLE course_unit
+    ADD CONSTRAINT unit_course_fk FOREIGN KEY ( unit_code )
+        REFERENCES unit ( unit_code );
+
+
