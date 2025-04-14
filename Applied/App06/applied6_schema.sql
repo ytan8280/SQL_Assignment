@@ -1,26 +1,32 @@
-set echo on
-spool applied6_schema_output.txt
+SET ECHO ON
+
+SPOOL applied6_schema_soln_output.txt
 
 /*
-FIT3171 Databases Applied 6
-applied6_schema.sql
+FIT3171 Applied 6 Sample Solution
+applied6_schema_soln.sql
 
-student id: 33524378
-student name: Tan Yan Yi
-last modified date: 7/04/2024
-
+Author: FIT Database Teaching Team
+License: Copyright Monash University, unless otherwise stated. All Rights Reserved.
+COPYRIGHT WARNING
+Warning
+This material is protected by copyright. For use within Monash University only. NOT FOR RESALE.
+Do not remove this notice.
 */
 
+-- 6.2
 -- DDL for Student-Unit-Enrolment model (using ALTER TABLE)
 --
 
 --
 -- Place DROP commands at head of schema file
 --
-drop table student CASCADE CONSTRAINTS purge;
-drop table unit CASCADE CONSTRAINTS purge;
-drop table enrolment CASCADE CONSTRAINTS purge;
 
+DROP TABLE enrolment CASCADE CONSTRAINTS PURGE;
+
+DROP TABLE student CASCADE CONSTRAINTS PURGE;
+
+DROP TABLE unit CASCADE CONSTRAINTS PURGE;
 
 -- Create Tables
 -- Here using both table and column constraints
@@ -45,12 +51,10 @@ COMMENT ON COLUMN student.stu_fname IS
 COMMENT ON COLUMN student.stu_dob IS
     'Student date of birth';
 
-/* Add STUDENT constraints here */
 ALTER TABLE student ADD CONSTRAINT student_pk PRIMARY KEY ( stu_nbr );
 
-ALTER TABLE student ADD CONSTRAINT check_stu_nbr CHECK ( stu_nbr > 10000000);
+ALTER TABLE student ADD CONSTRAINT ck_stu_nbr CHECK ( stu_nbr > 10000000 );
 
-/* Add UNIT data types here */
 CREATE TABLE unit (
     unit_code   CHAR(7) NOT NULL,
     unit_name   VARCHAR2(50) NOT NULL
@@ -62,13 +66,10 @@ COMMENT ON COLUMN unit.unit_code IS
 COMMENT ON COLUMN unit.unit_name IS
     'Unit name';
 
-/* Add UNIT constraints here */
 ALTER TABLE unit ADD CONSTRAINT unit_pk PRIMARY KEY ( unit_code );
 
-ALTER TABLE unit
-    ADD CONSTRAINT unit_uq UNIQUE ( unit_name);
+ALTER TABLE unit ADD CONSTRAINT uq_unit_name UNIQUE ( unit_name );
 
-/* Add ENROLMENT attributes and data types here */
 CREATE TABLE enrolment (
     stu_nbr          NUMBER(8) NOT NULL,
     unit_code        CHAR(7) NOT NULL,
@@ -96,10 +97,11 @@ COMMENT ON COLUMN enrolment.enrol_mark IS
 COMMENT ON COLUMN enrolment.enrol_grade IS
     'Enrolment grade (letter)';
 
-/* Add ENROLMENT constraints here */
-ALTER TABLE enrolment ADD CONSTRAINT enrolment_pk PRIMARY KEY ( stu_nbr, unit_code, enrol_year, enrol_semester );
-
-ALTER TABLE enrolment ADD CONSTRAINT check_enrol_semester CHECK ( enrol_semester = 1 OR enrol_semester = 2 OR enrol_semester = 3);
+ALTER TABLE enrolment
+    ADD CONSTRAINT enrolment_pk PRIMARY KEY ( stu_nbr,
+                                              unit_code,
+                                              enrol_year,
+                                              enrol_semester );
 
 ALTER TABLE enrolment
     ADD CONSTRAINT student_enrolment_fk FOREIGN KEY ( stu_nbr )
@@ -108,6 +110,102 @@ ALTER TABLE enrolment
 ALTER TABLE enrolment
     ADD CONSTRAINT unit_enrolment_fk FOREIGN KEY ( unit_code )
         REFERENCES unit ( unit_code );
+
+ALTER TABLE enrolment
+    ADD CONSTRAINT ck_enrol_sem CHECK ( enrol_semester IN (
+        '1',
+        '2',
+        '3'
+    ) );
+
+SPOOL OFF
+
+SET ECHO OFF
+
+A6-3 Modifying the structure of a database
+spool applied6_alter_soln_output.txt
+set echo on
+
+/*
+FIT3171 Applied 6 Sample Solution
+applied6_alter_soln.sql
+
+Databases units
+Author: FIT Database Teaching Team
+License: Copyright Monash University, unless otherwise stated. All Rights Reserved.
+COPYRIGHT WARNING
+Warning
+This material is protected by copyright. For use within Monash University only. NOT FOR RESALE.
+Do not remove this notice. 
+*/
+
+-- 6.3
+-- 1. Changing a tables structure
+-- ================================================================
+
+ALTER TABLE unit ADD (
+    unit_credit_points NUMBER(2, 0) DEFAULT 6 NOT NULL,
+    constraint chk_unitcreditpoints check (unit_credit_points in (3,6,12))
+);
+
+COMMENT ON COLUMN unit.unit_credit_points IS
+    'Unit credit points';
+
+DESC unit;
+
+-- 2. Changing a database structure
+-- ================================================================
+-- drop table statements
+DROP TABLE course CASCADE CONSTRAINTS PURGE;
+
+DROP TABLE course_unit CASCADE CONSTRAINTS PURGE;
+
+-- adding COURSE table
+CREATE TABLE course (
+    course_code        CHAR(5) NOT NULL,
+    course_name        VARCHAR2(30) NOT NULL,
+    course_totalpoints NUMBER(3) NOT NULL
+);
+
+COMMENT ON COLUMN course.course_code IS
+    'Course code';
+
+COMMENT ON COLUMN course.course_name IS
+    'Course name';
+
+COMMENT ON COLUMN course.course_totalpoints IS
+    'Course total credit points';
+
+ALTER TABLE course ADD CONSTRAINT course_pk PRIMARY KEY ( course_code );
+
+-- adding COURSE_UNIT table
+
+CREATE TABLE course_unit (
+    course_code CHAR(5) NOT NULL,
+    unit_code   CHAR(7) NOT NULL
+);
+
+COMMENT ON COLUMN course_unit.course_code IS
+    'Course code';
+
+COMMENT ON COLUMN course_unit.unit_code IS
+    'Unit code';
+
+ALTER TABLE course_unit ADD CONSTRAINT course_unit_pk PRIMARY KEY ( course_code,
+                                                                    unit_code );
+
+-- adding FKs
+
+ALTER TABLE course_unit
+    ADD CONSTRAINT course_courseunit_fk FOREIGN KEY ( course_code )
+        REFERENCES course ( course_code );
+
+ALTER TABLE course_unit
+    ADD CONSTRAINT unit_courseunit_fk FOREIGN KEY ( unit_code )
+        REFERENCES unit ( unit_code );
+
+DESC course;
+DESC course_unit;
 
 spool off
 set echo off
