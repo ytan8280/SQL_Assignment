@@ -10,8 +10,6 @@ SPOOL custorders_schema_output.txt
 --   site:      Oracle Database 12c
 --   type:      Oracle Database 12c
 
-
-
 DROP TABLE CUSTOMER CASCADE CONSTRAINTS 
 ;
 
@@ -191,6 +189,10 @@ ALTER TABLE PRODUCT
      pcat_id
     ) 
 ;
+
+SPOOL off
+set echo off
+
 
 
 
