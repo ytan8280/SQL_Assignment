@@ -15,6 +15,20 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="rent_agreement_no" id="0654E7CD-9732-7FD0-FE5D-D3907F940FBB">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:40:45 UTC</createdTime>
+<commentInRDBMS><![CDATA[Rental agreement number (surrogate PK)]]></commentInRDBMS>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="rent_lease_start" id="346E3634-44EC-BAB8-1C12-DD4DF2C77548">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-25 07:55:22 UTC</createdTime>
@@ -71,5 +85,64 @@
 <dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="prop_no" id="DF4A3067-915A-F55F-564A-078682C1E08E">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:11:21 UTC</createdTime>
+<commentInRDBMS><![CDATA[property number]]></commentInRDBMS>
+<generatorID>E755F4FA-D738-27E2-EBC8-A85EFC2DB069</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<referedAttribute>513127A6-5864-27BC-D0CA-FAE9F8E800C7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tenant_no" id="E9F5D2AC-C9FF-4F33-F93B-AD297D25EB77">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:13:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[tenant number]]></commentInRDBMS>
+<generatorID>A63304CA-6294-7639-029D-5730E8FD50FD</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<referedAttribute>902100C3-908D-0778-68E7-F8A5C5525F94</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4F01725A-5317-1E0C-1328-19DA8374DA81" name="RENT PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:11:41 UTC</createdTime>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0654E7CD-9732-7FD0-FE5D-D3907F940FBB</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="A755C0ED-B6C8-8147-59FE-89FD3ADF1DC1" name="RENT_NK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:44:32 UTC</createdTime>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<newElementsIDs>346E3634-44EC-BAB8-1C12-DD4DF2C77548,DF4A3067-915A-F55F-564A-078682C1E08E</newElementsIDs>
+<usedAttributes>
+<attributeRef>346E3634-44EC-BAB8-1C12-DD4DF2C77548</attributeRef>
+<attributeRef>DF4A3067-915A-F55F-564A-078682C1E08E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
 </Entity>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="tenant_rent_fk" directorySegmentName="seg_0" id="A63304CA-6294-7639-029D-5730E8FD50FD">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:13:07 UTC</createdTime>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<sourcePk>14269FA8-852D-81FE-8D45-5C169FA15778</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>contracts</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>330A7B6C-68DC-3617-1DF2-0CFAC5469DE7</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>4CFE9804-6104-FB86-5B2F-5C542875B6E4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

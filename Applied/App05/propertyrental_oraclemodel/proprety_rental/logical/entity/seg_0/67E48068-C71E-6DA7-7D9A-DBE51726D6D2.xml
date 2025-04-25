@@ -15,6 +15,22 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="prop_no" id="3CB52A34-F35E-98E9-8583-87DCB4B1ABF3">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:10:03 UTC</createdTime>
+<commentInRDBMS><![CDATA[property number]]></commentInRDBMS>
+<generatorID>DB3E19FC-887D-1AC9-E5DA-CE7033B5658F</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<referedAttribute>513127A6-5864-27BC-D0CA-FAE9F8E800C7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="maint_datetime" id="CD74276E-0A36-C60A-08C2-B91693CC3AA6">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-25 07:31:57 UTC</createdTime>
@@ -31,6 +47,7 @@
 <Attribute name="maint_desc" id="EAABDD59-6F6D-8C2F-B865-22EF2FA9ACFD">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-25 07:33:20 UTC</createdTime>
+<commentInRDBMS><![CDATA[maintenance description]]></commentInRDBMS>
 <ownerDesignName>proprety_rental</ownerDesignName>
 <engineerTo>
 <item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
@@ -67,6 +84,7 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>CD74276E-0A36-C60A-08C2-B91693CC3AA6</attributeRef>
+<attributeRef>3CB52A34-F35E-98E9-8583-87DCB4B1ABF3</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

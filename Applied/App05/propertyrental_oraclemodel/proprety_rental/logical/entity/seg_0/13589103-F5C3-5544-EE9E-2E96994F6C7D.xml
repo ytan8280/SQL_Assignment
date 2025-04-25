@@ -15,6 +15,20 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="dam_no" id="A510B74A-3878-CB9D-223B-EEF2EFF4AD4E">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:54:43 UTC</createdTime>
+<commentInRDBMS><![CDATA[damage_no]]></commentInRDBMS>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="dam_datetime" id="460D2472-1D95-35E1-05E6-7388F29DDFDE">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-25 07:52:52 UTC</createdTime>
@@ -38,9 +52,9 @@
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT025</logicalDatatype>
-<dataTypeSize>1</dataTypeSize>
-<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="dam_cost" id="61E706F6-46C8-9614-B90D-C99F2EAA269B">
 <createdBy>yanyi</createdBy>
@@ -56,6 +70,39 @@
 <dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="rent_agreement_no" id="FE092EFF-E5BE-5B50-8E55-5035F5B6BDA2">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:41:28 UTC</createdTime>
+<commentInRDBMS><![CDATA[Rental agreement number (surrogate PK)]]></commentInRDBMS>
+<generatorID>EBED5911-F3E0-E657-7876-DA810C285F20</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<referedAttribute>0654E7CD-9732-7FD0-FE5D-D3907F940FBB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pay_no" id="38354DFC-9D22-2157-CB82-80ACE4DCD520">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:21:58 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment number]]></commentInRDBMS>
+<generatorID>CADFA29F-747C-9561-D0AB-E288D75D8A6A</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>A4A907C6-A76B-B8F5-53EA-4CC3865D257B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="64ADC6E2-F33D-A15D-7ABD-041C9A708705" name="DAMAGE PK">
@@ -67,6 +114,19 @@
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
+<attributeRef>A510B74A-3878-CB9D-223B-EEF2EFF4AD4E</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="1E0245F5-2319-6482-619E-4423F4676B43" name="DAMAGE_NK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:49:37 UTC</createdTime>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<newElementsIDs>EBED5911-F3E0-E657-7876-DA810C285F20,460D2472-1D95-35E1-05E6-7388F29DDFDE</newElementsIDs>
+<usedAttributes>
+<attributeRef>FE092EFF-E5BE-5B50-8E55-5035F5B6BDA2</attributeRef>
 <attributeRef>460D2472-1D95-35E1-05E6-7388F29DDFDE</attributeRef>
 </usedAttributes>
 </identifier>

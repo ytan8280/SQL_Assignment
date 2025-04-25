@@ -45,16 +45,22 @@
 <Attribute name="pay_type" id="16AD870D-BC16-EBFD-FD92-F2F050684B6E">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-25 07:45:15 UTC</createdTime>
-<commentInRDBMS><![CDATA[payment type]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[payment type, B-Bond, D-Damage,R-Rental]]></commentInRDBMS>
 <ownerDesignName>proprety_rental</ownerDesignName>
 <engineerTo>
 <item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
 </engineerTo>
+<constraintName>chk_pay_type</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="Bond"/>
+<valueDef value="D" description="Damage"/>
+<valueDef value="R" description="Rental"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="pay_amount" id="08BC5CA4-B030-4A47-9DB0-8DB7C1967899">
 <createdBy>yanyi</createdBy>
@@ -83,6 +89,38 @@
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="paymethod_id" id="D83A64F0-133C-F792-EC38-99C14472CBD8">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:23:53 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment method id]]></commentInRDBMS>
+<generatorID>61DB89F3-9791-E640-CCF7-1A798B5CBCEF</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<referedAttribute>86FB4FCD-7ED2-FA61-9EA0-CD2C336B764D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rent_agreement_no" id="2E6311A1-66CD-28E5-1D22-D3136ADD6814">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:41:28 UTC</createdTime>
+<commentInRDBMS><![CDATA[Rental agreement number (surrogate PK)]]></commentInRDBMS>
+<generatorID>10647DF3-2A25-06D7-2DF1-8D063C5AD1FD</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<referedAttribute>0654E7CD-9732-7FD0-FE5D-D3907F940FBB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

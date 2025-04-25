@@ -95,7 +95,6 @@
 <engineerTo>
 <item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="property_maintenance_fk" directorySegmentName="seg_0" id="DB3E19FC-887D-1AC9-E5DA-CE7033B5658F">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 08:10:03 UTC</createdTime>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<sourcePk>10E57EE4-B427-86D5-BEBB-B4885D08DABB</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>requires</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>7A8F9706-F7FF-0E01-8227-57593B2BE3AC</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>67E48068-C71E-6DA7-7D9A-DBE51726D6D2</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

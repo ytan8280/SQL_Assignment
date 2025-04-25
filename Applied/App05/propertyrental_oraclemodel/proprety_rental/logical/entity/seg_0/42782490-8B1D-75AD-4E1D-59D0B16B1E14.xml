@@ -18,6 +18,7 @@
 <Attribute name="owner_no" id="3A9BC1C1-ABF3-A084-D14B-56721ED7BE44">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-25 07:29:03 UTC</createdTime>
+<commentInRDBMS><![CDATA[owner number]]></commentInRDBMS>
 <ownerDesignName>proprety_rental</ownerDesignName>
 <engineerTo>
 <item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
