@@ -1,0 +1,102 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="938CADAB-9B4C-1789-9762-23B7B4F410CF" name="PAYMENT">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 07:41:03 UTC</createdTime>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="pay_no" id="A4A907C6-A76B-B8F5-53EA-4CC3865D257B">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 07:42:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment number]]></commentInRDBMS>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pay_date" id="868C5710-AD9E-0655-F153-C1A08676C930">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 07:43:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment date]]></commentInRDBMS>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pay_type" id="16AD870D-BC16-EBFD-FD92-F2F050684B6E">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 07:45:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment type]]></commentInRDBMS>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pay_amount" id="08BC5CA4-B030-4A47-9DB0-8DB7C1967899">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 07:46:13 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment amount]]></commentInRDBMS>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pay_paidby" id="16BC1CCE-B20C-4399-5F86-DADD5AFB5071">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 07:46:47 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment paid by]]></commentInRDBMS>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="27ED0AF8-2987-A3C1-C4DB-D858BAECAD75" name="PAYMENT PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 07:42:24 UTC</createdTime>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<engineerTo>
+<item key="0D716E1A-88A0-C598-0BE9-0E517B9E7CC0" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A4A907C6-A76B-B8F5-53EA-4CC3865D257B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

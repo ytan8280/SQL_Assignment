@@ -13,4 +13,34 @@
 <diagramColor>-1</diagramColor>
 <display>false</display>
 <notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="13589103-F5C3-5544-EE9E-2E96994F6C7D" otype="Entity" vid="58448B18-B5BC-76CF-73F1-440B39739284">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="307" y="460" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="330A7B6C-68DC-3617-1DF2-0CFAC5469DE7" otype="Entity" vid="6ADC6A4F-5747-6345-E433-414D43982C21">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="431" y="316" width="193" height="105"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="42782490-8B1D-75AD-4E1D-59D0B16B1E14" otype="Entity" vid="3555B201-8E0D-0FC1-5244-5513DA54F733">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="234" y="33" width="208" height="119"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="4CFE9804-6104-FB86-5B2F-5C542875B6E4" otype="Entity" vid="2B511B06-75A5-070B-AD37-B726025EEF17">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="504" y="69" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="67E48068-C71E-6DA7-7D9A-DBE51726D6D2" otype="Entity" vid="321A1716-0538-D308-E10B-1C1A2A1F7A4E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="29" y="182" width="168" height="106"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="7A8F9706-F7FF-0E01-8227-57593B2BE3AC" otype="Entity" vid="9F2AF9F7-3ECA-E8A2-90A2-8114F719F265">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="253" y="255" width="167" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="938CADAB-9B4C-1789-9762-23B7B4F410CF" otype="Entity" vid="DAC48544-E032-4314-82F6-9FC4D17AFC0E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="33" y="318" width="165" height="117"/>
+</OView>
+</objectViews>
 </Diagram>
