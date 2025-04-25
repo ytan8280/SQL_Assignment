@@ -12,186 +12,50 @@ SQL>
 SQL> DROP TABLE DAMAGE CASCADE CONSTRAINTS 
   2  ;
 
-Error starting at line : 15 in command -
-DROP TABLE DAMAGE CASCADE CONSTRAINTS
-Error report -
-ORA-00942: table or view does not exist
+Table DAMAGE dropped.
 
-https://docs.oracle.com/error-help/db/ora-00942/
-00942. 00000 -  "table or view%s does not exist"
-*Cause:    The specified table or view did not exist, or a synonym
-           pointed to a table or view that did not exist.
-           To find existing user tables and views, query the
-           ALL_TABLES and ALL_VIEWS data dictionary views. Certain
-           privileges may be required to access the table. If an
-           application returned this message, then the table that the
-           application tried to access did not exist in the database, or
-           the application did not have access to it.
-*Action:   Check each of the following
-           - The spelling of the table or view name is correct.
-           - The referenced table or view name does exist.
-           - The synonym points to an existing table or view.
 SQL> 
 SQL> DROP TABLE MAINTENANCE CASCADE CONSTRAINTS 
   2  ;
 
-Error starting at line : 18 in command -
-DROP TABLE MAINTENANCE CASCADE CONSTRAINTS
-Error report -
-ORA-00942: table or view does not exist
+Table MAINTENANCE dropped.
 
-https://docs.oracle.com/error-help/db/ora-00942/
-00942. 00000 -  "table or view%s does not exist"
-*Cause:    The specified table or view did not exist, or a synonym
-           pointed to a table or view that did not exist.
-           To find existing user tables and views, query the
-           ALL_TABLES and ALL_VIEWS data dictionary views. Certain
-           privileges may be required to access the table. If an
-           application returned this message, then the table that the
-           application tried to access did not exist in the database, or
-           the application did not have access to it.
-*Action:   Check each of the following
-           - The spelling of the table or view name is correct.
-           - The referenced table or view name does exist.
-           - The synonym points to an existing table or view.
 SQL> 
 SQL> DROP TABLE OWNER CASCADE CONSTRAINTS 
   2  ;
 
-Error starting at line : 21 in command -
-DROP TABLE OWNER CASCADE CONSTRAINTS
-Error report -
-ORA-00942: table or view does not exist
+Table OWNER dropped.
 
-https://docs.oracle.com/error-help/db/ora-00942/
-00942. 00000 -  "table or view%s does not exist"
-*Cause:    The specified table or view did not exist, or a synonym
-           pointed to a table or view that did not exist.
-           To find existing user tables and views, query the
-           ALL_TABLES and ALL_VIEWS data dictionary views. Certain
-           privileges may be required to access the table. If an
-           application returned this message, then the table that the
-           application tried to access did not exist in the database, or
-           the application did not have access to it.
-*Action:   Check each of the following
-           - The spelling of the table or view name is correct.
-           - The referenced table or view name does exist.
-           - The synonym points to an existing table or view.
 SQL> 
 SQL> DROP TABLE PAYMENT CASCADE CONSTRAINTS 
   2  ;
 
-Error starting at line : 24 in command -
-DROP TABLE PAYMENT CASCADE CONSTRAINTS
-Error report -
-ORA-00942: table or view does not exist
+Table PAYMENT dropped.
 
-https://docs.oracle.com/error-help/db/ora-00942/
-00942. 00000 -  "table or view%s does not exist"
-*Cause:    The specified table or view did not exist, or a synonym
-           pointed to a table or view that did not exist.
-           To find existing user tables and views, query the
-           ALL_TABLES and ALL_VIEWS data dictionary views. Certain
-           privileges may be required to access the table. If an
-           application returned this message, then the table that the
-           application tried to access did not exist in the database, or
-           the application did not have access to it.
-*Action:   Check each of the following
-           - The spelling of the table or view name is correct.
-           - The referenced table or view name does exist.
-           - The synonym points to an existing table or view.
 SQL> 
 SQL> DROP TABLE PAYMETHOD CASCADE CONSTRAINTS 
   2  ;
 
-Error starting at line : 27 in command -
-DROP TABLE PAYMETHOD CASCADE CONSTRAINTS
-Error report -
-ORA-00942: table or view does not exist
+Table PAYMETHOD dropped.
 
-https://docs.oracle.com/error-help/db/ora-00942/
-00942. 00000 -  "table or view%s does not exist"
-*Cause:    The specified table or view did not exist, or a synonym
-           pointed to a table or view that did not exist.
-           To find existing user tables and views, query the
-           ALL_TABLES and ALL_VIEWS data dictionary views. Certain
-           privileges may be required to access the table. If an
-           application returned this message, then the table that the
-           application tried to access did not exist in the database, or
-           the application did not have access to it.
-*Action:   Check each of the following
-           - The spelling of the table or view name is correct.
-           - The referenced table or view name does exist.
-           - The synonym points to an existing table or view.
 SQL> 
 SQL> DROP TABLE PROPERTY CASCADE CONSTRAINTS 
   2  ;
 
-Error starting at line : 30 in command -
-DROP TABLE PROPERTY CASCADE CONSTRAINTS
-Error report -
-ORA-00942: table or view does not exist
+Table PROPERTY dropped.
 
-https://docs.oracle.com/error-help/db/ora-00942/
-00942. 00000 -  "table or view%s does not exist"
-*Cause:    The specified table or view did not exist, or a synonym
-           pointed to a table or view that did not exist.
-           To find existing user tables and views, query the
-           ALL_TABLES and ALL_VIEWS data dictionary views. Certain
-           privileges may be required to access the table. If an
-           application returned this message, then the table that the
-           application tried to access did not exist in the database, or
-           the application did not have access to it.
-*Action:   Check each of the following
-           - The spelling of the table or view name is correct.
-           - The referenced table or view name does exist.
-           - The synonym points to an existing table or view.
 SQL> 
 SQL> DROP TABLE RENT CASCADE CONSTRAINTS 
   2  ;
 
-Error starting at line : 33 in command -
-DROP TABLE RENT CASCADE CONSTRAINTS
-Error report -
-ORA-00942: table or view does not exist
+Table RENT dropped.
 
-https://docs.oracle.com/error-help/db/ora-00942/
-00942. 00000 -  "table or view%s does not exist"
-*Cause:    The specified table or view did not exist, or a synonym
-           pointed to a table or view that did not exist.
-           To find existing user tables and views, query the
-           ALL_TABLES and ALL_VIEWS data dictionary views. Certain
-           privileges may be required to access the table. If an
-           application returned this message, then the table that the
-           application tried to access did not exist in the database, or
-           the application did not have access to it.
-*Action:   Check each of the following
-           - The spelling of the table or view name is correct.
-           - The referenced table or view name does exist.
-           - The synonym points to an existing table or view.
 SQL> 
 SQL> DROP TABLE TENANT CASCADE CONSTRAINTS 
   2  ;
 
-Error starting at line : 36 in command -
-DROP TABLE TENANT CASCADE CONSTRAINTS
-Error report -
-ORA-00942: table or view does not exist
+Table TENANT dropped.
 
-https://docs.oracle.com/error-help/db/ora-00942/
-00942. 00000 -  "table or view%s does not exist"
-*Cause:    The specified table or view did not exist, or a synonym
-           pointed to a table or view that did not exist.
-           To find existing user tables and views, query the
-           ALL_TABLES and ALL_VIEWS data dictionary views. Certain
-           privileges may be required to access the table. If an
-           application returned this message, then the table that the
-           application tried to access did not exist in the database, or
-           the application did not have access to it.
-*Action:   Check each of the following
-           - The spelling of the table or view name is correct.
-           - The referenced table or view name does exist.
-           - The synonym points to an existing table or view.
 SQL> 
 SQL> -- predefined type, no DDL - MDSYS.SDO_GEOMETRY
 SQL> 
