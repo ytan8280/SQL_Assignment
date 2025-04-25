@@ -5,14 +5,18 @@
 <createdTime>2025-04-25 07:08:15 UTC</createdTime>
 <autoRoute>false</autoRoute>
 <boxInbox>true</boxInbox>
-<showLegend>false</showLegend>
-<showLabels>false</showLabels>
+<showLegend>true</showLegend>
+<showLabels>true</showLabels>
 <showRelAttributes>false</showRelAttributes>
 <gridEnabled>false</gridEnabled>
 <showGrid>false</showGrid>
 <diagramColor>-1</diagramColor>
+<legendPosX>0</legendPosX>
+<legendPosY>12</legendPosY>
 <display>false</display>
-<notation>1</notation>
+<notation>2</notation>
+<showAllDetails>false</showAllDetails>
+<showElements>true</showElements>
 <objectViews>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="13589103-F5C3-5544-EE9E-2E96994F6C7D" otype="Entity" vid="58448B18-B5BC-76CF-73F1-440B39739284">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
@@ -21,6 +25,10 @@
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="330A7B6C-68DC-3617-1DF2-0CFAC5469DE7" otype="Entity" vid="6ADC6A4F-5747-6345-E433-414D43982C21">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
 <bounds x="431" y="316" width="193" height="105"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.TVLegend" oid="360D8302-635C-0B61-D19B-015C778B02AC" otype="Legend" vid="DA0CA044-E459-6EA1-3533-B257DECFD270">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="0" y="12" width="232" height="135"/>
 </OView>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="42782490-8B1D-75AD-4E1D-59D0B16B1E14" otype="Entity" vid="3555B201-8E0D-0FC1-5244-5513DA54F733">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
