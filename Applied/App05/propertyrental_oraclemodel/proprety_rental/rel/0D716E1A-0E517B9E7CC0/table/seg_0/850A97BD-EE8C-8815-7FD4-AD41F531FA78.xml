@@ -1,0 +1,133 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="850A97BD-EE8C-8815-7FD4-AD41F531FA78" name="TENANT">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>330A7B6C-68DC-3617-1DF2-0CFAC5469DE7</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="tenant_no" id="9EA65F15-39DA-35FB-D49C-8CD918FA9D31">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[tenant number]]></commentInRDBMS>
+<generatorID>902100C3-908D-0778-68E7-F8A5C5525F94</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tenant_givname" id="269FFF72-CFF4-677D-D205-9A9FFC2C9B9C">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[tenant given name]]></commentInRDBMS>
+<generatorID>D4EE2115-BAFE-738B-7FCC-502645B952E9</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tenant_famname" id="1BF49287-DBE1-7D91-B7D9-66995EB1F35B">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[tenant family name]]></commentInRDBMS>
+<generatorID>D3784B32-8984-3AC2-6B3E-858E0F02369B</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tenant_street" id="B40D5992-ADC5-2DF1-A255-06B1B8B73C7A">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[tenant street]]></commentInRDBMS>
+<generatorID>1E490D5D-715A-DF17-0D6E-28727839F82C</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tenant_city" id="DFB4E39F-B553-A034-36E1-0B01B9A60F49">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[tenant city]]></commentInRDBMS>
+<generatorID>8905BABB-305A-490D-5B1D-B55805961F84</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tenant_state" id="C1B48F9B-9460-D2E7-9A16-FF7E03B333F7">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[tenant state]]></commentInRDBMS>
+<generatorID>394C812C-8DE3-336C-8E92-F9988648755C</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tenant_pcode" id="3367A192-1653-363C-B5D6-8742722CE1EC">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[tenant postal code]]></commentInRDBMS>
+<generatorID>9F2E5F58-8011-7038-8273-43B3C92AA6E9</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tenant_phone" id="72DC1175-CD73-B99A-CC7B-385CA6084934">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[tenant phone]]></commentInRDBMS>
+<generatorID>2DB4E1EF-3991-4BDD-BE8E-868B360A15A3</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7BC7364A-A79E-BDC1-80FD-B5195A485D2B" name="TENANT_PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>14269FA8-852D-81FE-8D45-5C169FA15778</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9EA65F15-39DA-35FB-D49C-8CD918FA9D31"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

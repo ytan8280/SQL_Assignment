@@ -1,0 +1,93 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2BD2F735-D390-EFA2-4F4E-713DD750CA02" name="MAINTENANCE">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>67E48068-C71E-6DA7-7D9A-DBE51726D6D2</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="prop_no" id="B7E40B74-C8B2-3845-0529-06AE437E04EE">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[property number]]></commentInRDBMS>
+<generatorID>3CB52A34-F35E-98E9-8583-87DCB4B1ABF3</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5311C42F-5340-45C5-71B1-F0C66F661EAA" referredColumn="DDFA8C70-CDEF-84AC-A6EE-8A18DC4962CA"/>
+</associations>
+</Column>
+<Column name="maint_datetime" id="B9010DB4-DC30-359F-9CB3-171B39F63071">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[maintenance date and time]]></commentInRDBMS>
+<generatorID>CD74276E-0A36-C60A-08C2-B91693CC3AA6</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="maint_desc" id="9CADC4D3-FB0C-5479-690B-F9558B8D3576">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[maintenance description]]></commentInRDBMS>
+<generatorID>EAABDD59-6F6D-8C2F-B865-22EF2FA9ACFD</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="maint_cost" id="AE111B4C-381D-F153-D44C-81C3113A6AF9">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[maintenance cost]]></commentInRDBMS>
+<generatorID>4B1C7D42-521C-97B5-70DD-330B7CF6AAE9</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="ECB5D5A2-D20D-FFC5-6775-FB4E0EC2F7E9" name="MAINTENANCE_PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>4E789D46-C045-8D0A-E324-B197ABD626E8</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B9010DB4-DC30-359F-9CB3-171B39F63071"/>
+<colUsage columnID="B7E40B74-C8B2-3845-0529-06AE437E04EE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1CF50404-123E-4E20-E00B-8CCDE557C897" name="property_maintenance_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>DB3E19FC-887D-1AC9-E5DA-CE7033B5658F</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B7E40B74-C8B2-3845-0529-06AE437E04EE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

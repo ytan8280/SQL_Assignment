@@ -1,0 +1,157 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2E30B0D7-0D9F-F928-51F0-680F42249DEF" name="DAMAGE">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>13589103-F5C3-5544-EE9E-2E96994F6C7D</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="dam_no" id="750E3FD3-FA0E-5717-1254-51B168F6DCCC">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[damage_no]]></commentInRDBMS>
+<generatorID>A510B74A-3878-CB9D-223B-EEF2EFF4AD4E</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dam_datetime" id="57A63B5E-6574-F645-819E-6766380F766B">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[damage date and time]]></commentInRDBMS>
+<generatorID>460D2472-1D95-35E1-05E6-7388F29DDFDE</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dam_type" id="DD2D36AB-EF8B-91D2-FD4A-671DA55DEE94">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[damage type]]></commentInRDBMS>
+<generatorID>93990A37-91E4-3920-63EF-9BB7BA2621FC</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dam_cost" id="243391F0-5487-18ED-E558-08AD5E19A79F">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[damage cost]]></commentInRDBMS>
+<generatorID>61E706F6-46C8-9614-B90D-C99F2EAA269B</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rent_agreement_no" id="453CECE4-9B4D-BD80-5FC9-E743E9E37655">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[Rental agreement number (surrogate PK)]]></commentInRDBMS>
+<generatorID>FE092EFF-E5BE-5B50-8E55-5035F5B6BDA2</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5FCC9D9B-D288-F264-E977-B2CF0D1B2EA7" referredColumn="2EF22380-F3CA-EF8B-4854-D75F8DBAF709"/>
+</associations>
+</Column>
+<Column name="pay_no" id="00578EF4-E679-FFA4-7B2E-6C4465A05430">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment number]]></commentInRDBMS>
+<generatorID>38354DFC-9D22-2157-CB82-80ACE4DCD520</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C57E96D5-F626-27B9-DACF-212D7B23F525" referredColumn="BADE7FE5-178E-973B-CA9B-6534830F5876"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B8D53AD6-0A0B-13CA-5E44-55E60D24F961" name="DAMAGE_PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>64ADC6E2-F33D-A15D-7ABD-041C9A708705</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="750E3FD3-FA0E-5717-1254-51B168F6DCCC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D7DEB0E4-7A86-0533-F758-C8C9C48A2130" name="DAMAGE_NK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>1E0245F5-2319-6482-619E-4423F4676B43</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="453CECE4-9B4D-BD80-5FC9-E743E9E37655"/>
+<colUsage columnID="57A63B5E-6574-F645-819E-6766380F766B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2348193F-AD80-9A2A-56A4-D8065646165C" name="DAMAGE__IDX">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>CADFA29F-747C-9561-D0AB-E288D75D8A6A</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="00578EF4-E679-FFA4-7B2E-6C4465A05430"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D64FE43B-A3CD-EB75-F75B-6FA93420C773" name="damage_tenant_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>CADFA29F-747C-9561-D0AB-E288D75D8A6A</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="00578EF4-E679-FFA4-7B2E-6C4465A05430"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4284B648-6D35-1CC2-786E-87130058BC0E" name="rent_damage_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>EBED5911-F3E0-E657-7876-DA810C285F20</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="453CECE4-9B4D-BD80-5FC9-E743E9E37655"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

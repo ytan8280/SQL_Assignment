@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="5311C42F-5340-45C5-71B1-F0C66F661EAA" containerWithKeyObject="2BD2F735-D390-EFA2-4F4E-713DD750CA02" localFKIndex="1CF50404-123E-4E20-E00B-8CCDE557C897" name="property_maintenance_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-25 09:23:15 UTC</createdTime>
+<generatorID>DB3E19FC-887D-1AC9-E5DA-CE7033B5658F</generatorID>
+<ownerDesignName>proprety_rental</ownerDesignName>
+<referredTableLongName>PROPERTY</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>7E195563-E5AA-489D-CB42-889D1189EDF4</referredTableID>
+<keyObject>9447628D-A5D0-6845-C71B-67B03204F8D9</keyObject>
+<referredKeyID>9447628D-A5D0-6845-C71B-67B03204F8D9</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>prop_no</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
