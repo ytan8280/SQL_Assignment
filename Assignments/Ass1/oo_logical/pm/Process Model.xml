@@ -1,7 +1,0 @@
-<?xml version = '1.0' encoding = 'UTF-8'?>
-<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="65521106-AB95-3A7E-87C5-8D2D453023B0">
-<createdBy>yanyi</createdBy>
-<createdTime>2025-04-29 05:18:09 UTC</createdTime>
-<ownerDesignName>oo_logical</ownerDesignName>
-<shouldBeOpen>false</shouldBeOpen>
-</ProcessModel>
