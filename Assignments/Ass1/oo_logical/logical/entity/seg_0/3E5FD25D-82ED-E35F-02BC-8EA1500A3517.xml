@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3E5FD25D-82ED-E35F-02BC-8EA1500A3517" name="ADDRESS">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 07:08:16 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="addr_street" id="2DBC56CA-770D-B00B-1BCE-E34E0697AA0A">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 07:09:03 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address street]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_town" id="FE7F151E-2200-0652-7F6F-6C127112FD62">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 07:09:04 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address town]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_postcode" id="0C203A6E-D002-5BC6-A584-AA784573BB40">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 07:09:04 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address postcode]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_country" id="DACEBE63-4FB1-D80C-F8C0-6301F9F002D8">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 07:09:04 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address country]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="50CF810E-62EB-57C3-8074-8CA6CDFAE3EA" name="ADDRESS PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 07:09:36 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A</attributeRef>
+<attributeRef>FE7F151E-2200-0652-7F6F-6C127112FD62</attributeRef>
+<attributeRef>0C203A6E-D002-5BC6-A584-AA784573BB40</attributeRef>
+<attributeRef>DACEBE63-4FB1-D80C-F8C0-6301F9F002D8</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
