@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="cabin_manifest_fk" directorySegmentName="seg_0" id="BB7853E3-86B4-3DD8-3B0B-8140A4E1B8D6">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 11:58:06 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<sourcePk>82DC6824-B0EA-6F7A-88D7-3641F2B10118</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>allocated_to</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>7CBF87FF-0964-4D0C-CE8D-1BED8A37BBF1</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>61199142-588C-D43B-57EF-14D2AD18F491</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

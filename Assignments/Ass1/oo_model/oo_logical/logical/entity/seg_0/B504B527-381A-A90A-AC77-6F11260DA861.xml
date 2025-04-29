@@ -1,0 +1,183 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B504B527-381A-A90A-AC77-6F11260DA861" name="PASSENGER">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:00:53 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="pass_id" id="E226C7AE-0F87-F91D-462B-251EE36B84E7">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:01:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger id]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_fname" id="4637C5DA-9694-CE3A-ECBB-351B76E80C7B">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:00:59 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger first name]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_lname" id="79CB496B-0C6B-D979-B873-265E02BFE385">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:01:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger last name]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_gender" id="04B9DE9A-186E-C6D9-A776-98FE4D35FCBD">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:01:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger gender]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_dob" id="640D52C7-4B4B-63D0-B594-AC1BAB3626B4">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:01:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger date of birth]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_street" id="ED5049A3-424A-0EFB-DA48-C3C978B27BF2">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:02:31 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address street]]></commentInRDBMS>
+<generatorID>BFBC6A97-4431-50AC-AE6A-EFCC60EE5695</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_town" id="0BC41C90-A53B-29BA-D2F1-B6A0EABBFA86">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:02:31 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address town]]></commentInRDBMS>
+<generatorID>BFBC6A97-4431-50AC-AE6A-EFCC60EE5695</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>FE7F151E-2200-0652-7F6F-6C127112FD62</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_postcode" id="BC867386-F1F0-3A49-6689-6270B5E66B5C">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:02:31 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address postcode]]></commentInRDBMS>
+<generatorID>BFBC6A97-4431-50AC-AE6A-EFCC60EE5695</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>0C203A6E-D002-5BC6-A584-AA784573BB40</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_country" id="573D26A5-7B64-81B7-FBE0-AC177326D625">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:02:31 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address country]]></commentInRDBMS>
+<generatorID>BFBC6A97-4431-50AC-AE6A-EFCC60EE5695</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>DACEBE63-4FB1-D80C-F8C0-6301F9F002D8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="guardian_id" id="726B3883-0874-12C0-DAD1-316BCF675CA7">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:04:03 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger id]]></commentInRDBMS>
+<generatorID>0981430A-41A5-B248-E07E-4DAC50FAE8E5</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>E226C7AE-0F87-F91D-462B-251EE36B84E7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A34763CE-D993-C657-766F-8BFEE364DA7A" name="PASSENGER PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:01:10 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E226C7AE-0F87-F91D-462B-251EE36B84E7</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

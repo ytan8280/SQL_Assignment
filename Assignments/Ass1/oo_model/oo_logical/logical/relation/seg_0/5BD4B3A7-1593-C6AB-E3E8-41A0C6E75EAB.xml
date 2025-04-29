@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="ship_cruise_fk" directorySegmentName="seg_0" id="5BD4B3A7-1593-C6AB-E3E8-41A0C6E75EAB">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 11:52:14 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<sourcePk>C49C5C27-C10F-AE1B-F986-BE1D2D804315</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>used_by</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B5269B76-8F3F-26C6-F5F8-80105BA79DC4</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E20029A2-6A1A-E74B-AE65-293A03050D9D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

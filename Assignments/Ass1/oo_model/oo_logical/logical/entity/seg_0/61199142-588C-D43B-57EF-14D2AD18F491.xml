@@ -15,6 +15,38 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cruise_id" id="14109363-619C-F3A3-6D97-EBFD80068446">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 11:53:35 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise ID]]></commentInRDBMS>
+<generatorID>2D1F078A-BD45-D2FD-7F46-3A0D5A2E2D44</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>84070AC5-1A4D-31A3-E415-4D661518BDEA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cabin_no" id="EC90634C-144F-DF0E-EFB5-FAFEF83372D1">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 11:58:06 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cabin number]]></commentInRDBMS>
+<generatorID>BB7853E3-86B4-3DD8-3B0B-8140A4E1B8D6</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>EC36A8C9-B3CC-911A-1AA4-413CC106A2B7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="board_datetime" id="72C63A49-7584-ACA7-7667-09D6C6806B99">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 06:30:35 UTC</createdTime>
@@ -26,6 +58,38 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_id" id="08704E0B-D906-9EB0-EFA2-425BB7D215A7">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:03:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger id]]></commentInRDBMS>
+<generatorID>6149B3FA-C3FD-06FA-8866-410010ED0CD7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>E226C7AE-0F87-F91D-462B-251EE36B84E7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ship_code" id="F9E1821E-E8E4-DA39-3195-8314EA523C09">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:03:35 UTC</createdTime>
+<commentInRDBMS><![CDATA[Ship code]]></commentInRDBMS>
+<generatorID>BB7853E3-86B4-3DD8-3B0B-8140A4E1B8D6</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>C8F1B18F-52B8-C37E-3DC5-BEC60859AFE4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
@@ -40,6 +104,8 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>A9BAB38F-8386-A76E-59C0-9690E51EE018</attributeRef>
+<attributeRef>14109363-619C-F3A3-6D97-EBFD80068446</attributeRef>
+<attributeRef>08704E0B-D906-9EB0-EFA2-425BB7D215A7</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

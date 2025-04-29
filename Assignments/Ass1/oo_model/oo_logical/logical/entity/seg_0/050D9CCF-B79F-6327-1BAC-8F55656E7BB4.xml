@@ -43,6 +43,22 @@
 <dataTypeSize>6</dataTypeSize>
 <ownDataTypeParameters>6,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="cruise_id" id="3D908B81-D4F2-A890-BD53-CCE57C7AFA3F">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:25:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise ID]]></commentInRDBMS>
+<generatorID>13CFB4FF-9D10-3AD9-32D8-886876E08264</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>84070AC5-1A4D-31A3-E415-4D661518BDEA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="48ADDA42-02BB-9AE2-BE3C-ED5761985622" name="ITINERARY PK">

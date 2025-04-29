@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="passenger_manifest_fk" directorySegmentName="seg_0" id="6149B3FA-C3FD-06FA-8866-410010ED0CD7">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:03:12 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<sourcePk>A34763CE-D993-C657-766F-8BFEE364DA7A</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>recorded_in</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B504B527-381A-A90A-AC77-6F11260DA861</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>61199142-588C-D43B-57EF-14D2AD18F491</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
