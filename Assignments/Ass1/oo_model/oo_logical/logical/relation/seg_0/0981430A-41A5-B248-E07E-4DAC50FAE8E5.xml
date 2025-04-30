@@ -11,7 +11,7 @@
 <nameOnSource>guardian_of</nameOnSource>
 <nameOnTarget> </nameOnTarget>
 <optionalSource>true</optionalSource>
-<optionalTarget>false</optionalTarget>
+<optionalTarget>true</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>B504B527-381A-A90A-AC77-6F11260DA861</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

@@ -114,6 +114,22 @@
 <dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="country_code" id="39554C63-3963-A0B8-CE59-46C1E2F54D30">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-30 05:40:13 UTC</createdTime>
+<commentInRDBMS><![CDATA[Country code]]></commentInRDBMS>
+<generatorID>30B1E112-DB22-58FA-39B8-6AB6E8856154</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>F150C1D8-18EE-D9E0-775B-7D146BDA0813</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="C49C5C27-C10F-AE1B-F986-BE1D2D804315" name="SHIP PK">

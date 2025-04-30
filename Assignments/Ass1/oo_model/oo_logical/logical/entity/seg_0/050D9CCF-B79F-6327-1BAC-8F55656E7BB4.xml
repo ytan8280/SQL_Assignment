@@ -59,6 +59,22 @@
 <dataTypePrecision>4</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="port_code" id="6814E7A4-4513-CE4E-0378-A233D9FB4A4C">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-30 05:31:33 UTC</createdTime>
+<commentInRDBMS><![CDATA[Port code]]></commentInRDBMS>
+<generatorID>30DB6563-5988-FA47-4DC3-C1BF3CB6B28B</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>98F07178-376F-E7DD-7A75-4D00D7150ACC</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="48ADDA42-02BB-9AE2-BE3C-ED5761985622" name="ITINERARY PK">
@@ -71,6 +87,7 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>5253742F-4415-4BEF-DC3B-B90310AC0605</attributeRef>
+<attributeRef>3D908B81-D4F2-A890-BD53-CCE57C7AFA3F</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

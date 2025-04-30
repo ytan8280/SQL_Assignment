@@ -148,7 +148,7 @@
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="guardian_id" id="726B3883-0874-12C0-DAD1-316BCF675CA7">
+<Attribute name="pass_guardian_id" id="726B3883-0874-12C0-DAD1-316BCF675CA7">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 12:04:03 UTC</createdTime>
 <commentInRDBMS><![CDATA[Passenger id]]></commentInRDBMS>

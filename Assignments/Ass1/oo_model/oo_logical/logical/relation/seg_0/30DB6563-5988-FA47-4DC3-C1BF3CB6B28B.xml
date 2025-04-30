@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="port_itinerary_fk" directorySegmentName="seg_0" id="30DB6563-5988-FA47-4DC3-C1BF3CB6B28B">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-30 05:31:33 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<sourcePk>46D22125-B9EE-FA8A-063D-ED617A849C99</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>saves_in</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9B5E5258-DFA9-0188-E2D7-E4ACD17D5940</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>050D9CCF-B79F-6327-1BAC-8F55656E7BB4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
