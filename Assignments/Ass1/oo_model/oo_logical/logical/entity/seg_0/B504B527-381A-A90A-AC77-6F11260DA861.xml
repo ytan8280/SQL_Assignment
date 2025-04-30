@@ -84,22 +84,6 @@
 <logicalDatatype>LOGDT007</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="addr_street" id="ED5049A3-424A-0EFB-DA48-C3C978B27BF2">
-<createdBy>yanyi</createdBy>
-<createdTime>2025-04-29 12:02:31 UTC</createdTime>
-<commentInRDBMS><![CDATA[Address street]]></commentInRDBMS>
-<generatorID>BFBC6A97-4431-50AC-AE6A-EFCC60EE5695</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
-</engineerTo>
-<referedAttribute>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="addr_town" id="0BC41C90-A53B-29BA-D2F1-B6A0EABBFA86">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 12:02:31 UTC</createdTime>
@@ -132,22 +116,6 @@
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="addr_country" id="573D26A5-7B64-81B7-FBE0-AC177326D625">
-<createdBy>yanyi</createdBy>
-<createdTime>2025-04-29 12:02:31 UTC</createdTime>
-<commentInRDBMS><![CDATA[Address country]]></commentInRDBMS>
-<generatorID>BFBC6A97-4431-50AC-AE6A-EFCC60EE5695</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
-</engineerTo>
-<referedAttribute>DACEBE63-4FB1-D80C-F8C0-6301F9F002D8</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="pass_guardian_id" id="726B3883-0874-12C0-DAD1-316BCF675CA7">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 12:04:03 UTC</createdTime>
@@ -163,6 +131,38 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_id" id="6D346F5D-88E2-2BBB-E015-24A2D7A1EB2E">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-30 06:00:45 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address id]]></commentInRDBMS>
+<generatorID>BFBC6A97-4431-50AC-AE6A-EFCC60EE5695</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>E3FD65D1-B965-98A5-B3B6-661CA1FA3438</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_street" id="8BC3CF85-DB50-D9D7-E4E3-53D8E0D50A7A">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-30 06:01:20 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address street]]></commentInRDBMS>
+<generatorID>BFBC6A97-4431-50AC-AE6A-EFCC60EE5695</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>

@@ -84,20 +84,6 @@
 <dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="ship_registered_country_name" id="586EA294-3E86-7F9B-57FE-08609E8823AA">
-<createdBy>yanyi</createdBy>
-<createdTime>2025-04-29 06:13:22 UTC</createdTime>
-<commentInRDBMS><![CDATA[Ship registered country name]]></commentInRDBMS>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>50,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="op_id" id="EE5113D1-28F1-6505-758E-66B9FE386459">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 11:48:42 UTC</createdTime>

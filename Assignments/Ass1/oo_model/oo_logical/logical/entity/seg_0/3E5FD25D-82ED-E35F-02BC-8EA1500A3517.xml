@@ -15,6 +15,20 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="addr_id" id="E3FD65D1-B965-98A5-B3B6-661CA1FA3438">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-30 06:00:33 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address id]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="addr_street" id="2DBC56CA-770D-B00B-1BCE-E34E0697AA0A">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 07:09:03 UTC</createdTime>
@@ -57,19 +71,21 @@
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="addr_country" id="DACEBE63-4FB1-D80C-F8C0-6301F9F002D8">
+<Attribute name="country_code" id="B953953F-9BFF-B25D-D2CD-98295E85D4D0">
 <createdBy>yanyi</createdBy>
-<createdTime>2025-04-29 07:09:04 UTC</createdTime>
-<commentInRDBMS><![CDATA[Address country]]></commentInRDBMS>
+<createdTime>2025-04-30 05:51:35 UTC</createdTime>
+<commentInRDBMS><![CDATA[Country code]]></commentInRDBMS>
+<generatorID>D560F750-B767-7F3E-97A1-D02ABB360A88</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
 </engineerTo>
+<referedAttribute>F150C1D8-18EE-D9E0-775B-7D146BDA0813</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
@@ -82,10 +98,10 @@
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
-<attributeRef>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A</attributeRef>
 <attributeRef>FE7F151E-2200-0652-7F6F-6C127112FD62</attributeRef>
 <attributeRef>0C203A6E-D002-5BC6-A584-AA784573BB40</attributeRef>
-<attributeRef>DACEBE63-4FB1-D80C-F8C0-6301F9F002D8</attributeRef>
+<attributeRef>E3FD65D1-B965-98A5-B3B6-661CA1FA3438</attributeRef>
+<attributeRef>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>
