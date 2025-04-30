@@ -15,20 +15,6 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="addr_id" id="E3FD65D1-B965-98A5-B3B6-661CA1FA3438">
-<createdBy>yanyi</createdBy>
-<createdTime>2025-04-30 06:00:33 UTC</createdTime>
-<commentInRDBMS><![CDATA[Address id]]></commentInRDBMS>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>7</dataTypePrecision>
-<ownDataTypeParameters>,7,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="addr_street" id="2DBC56CA-770D-B00B-1BCE-E34E0697AA0A">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 07:09:03 UTC</createdTime>
@@ -100,7 +86,6 @@
 <usedAttributes>
 <attributeRef>FE7F151E-2200-0652-7F6F-6C127112FD62</attributeRef>
 <attributeRef>0C203A6E-D002-5BC6-A584-AA784573BB40</attributeRef>
-<attributeRef>E3FD65D1-B965-98A5-B3B6-661CA1FA3438</attributeRef>
 <attributeRef>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A</attributeRef>
 </usedAttributes>
 </identifier>

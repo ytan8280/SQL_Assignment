@@ -133,22 +133,6 @@
 <dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="addr_id" id="6D346F5D-88E2-2BBB-E015-24A2D7A1EB2E">
-<createdBy>yanyi</createdBy>
-<createdTime>2025-04-30 06:00:45 UTC</createdTime>
-<commentInRDBMS><![CDATA[Address id]]></commentInRDBMS>
-<generatorID>BFBC6A97-4431-50AC-AE6A-EFCC60EE5695</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
-</engineerTo>
-<referedAttribute>E3FD65D1-B965-98A5-B3B6-661CA1FA3438</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>7</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="addr_street" id="8BC3CF85-DB50-D9D7-E4E3-53D8E0D50A7A">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-30 06:01:20 UTC</createdTime>
