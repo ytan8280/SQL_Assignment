@@ -15,6 +15,22 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ship_code" id="C8F1B18F-52B8-C37E-3DC5-BEC60859AFE4">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 11:50:16 UTC</createdTime>
+<commentInRDBMS><![CDATA[Ship code]]></commentInRDBMS>
+<generatorID>0F381CBD-6FFC-83EC-89E5-33C776B4A425</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>1038D06D-37E1-384F-886A-F2693A267F28</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="cabin_no" id="EC36A8C9-B3CC-911A-1AA4-413CC106A2B7">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 06:26:28 UTC</createdTime>
@@ -25,9 +41,9 @@
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>7</dataTypePrecision>
-<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="cabin_sleep_capacity" id="4B925470-35C1-6D24-2CFF-0AFE42DC1B83">
 <createdBy>yanyi</createdBy>
@@ -63,22 +79,6 @@
 <valueDef value="S" description="Suite"/>
 </listOfValues>
 <ownDataTypeParameters>1,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="ship_code" id="C8F1B18F-52B8-C37E-3DC5-BEC60859AFE4">
-<createdBy>yanyi</createdBy>
-<createdTime>2025-04-29 11:50:16 UTC</createdTime>
-<commentInRDBMS><![CDATA[Ship code]]></commentInRDBMS>
-<generatorID>0F381CBD-6FFC-83EC-89E5-33C776B4A425</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
-</engineerTo>
-<referedAttribute>1038D06D-37E1-384F-886A-F2693A267F28</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>7</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

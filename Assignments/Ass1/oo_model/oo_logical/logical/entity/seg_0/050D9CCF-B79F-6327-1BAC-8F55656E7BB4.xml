@@ -15,10 +15,26 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="datetime" id="5253742F-4415-4BEF-DC3B-B90310AC0605">
+<Attribute name="cruise_id" id="3D908B81-D4F2-A890-BD53-CCE57C7AFA3F">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-29 12:25:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise ID]]></commentInRDBMS>
+<generatorID>13CFB4FF-9D10-3AD9-32D8-886876E08264</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>84070AC5-1A4D-31A3-E415-4D661518BDEA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="itinerary_datetime" id="5253742F-4415-4BEF-DC3B-B90310AC0605">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 10:38:26 UTC</createdTime>
-<commentInRDBMS><![CDATA[Cruise Departure or Arrival Date and Time]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[Itinerary Cruise Departure or Arrival Date and Time]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
@@ -46,22 +62,6 @@
 <valueDef value="D" description="Depart"/>
 </listOfValues>
 <ownDataTypeParameters>1,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="cruise_id" id="3D908B81-D4F2-A890-BD53-CCE57C7AFA3F">
-<createdBy>yanyi</createdBy>
-<createdTime>2025-04-29 12:25:01 UTC</createdTime>
-<commentInRDBMS><![CDATA[Cruise ID]]></commentInRDBMS>
-<generatorID>13CFB4FF-9D10-3AD9-32D8-886876E08264</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
-</engineerTo>
-<referedAttribute>84070AC5-1A4D-31A3-E415-4D661518BDEA</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>4</dataTypePrecision>
-<ownDataTypeParameters>,4,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="port_code" id="6814E7A4-4513-CE4E-0378-A233D9FB4A4C">
 <createdBy>yanyi</createdBy>
