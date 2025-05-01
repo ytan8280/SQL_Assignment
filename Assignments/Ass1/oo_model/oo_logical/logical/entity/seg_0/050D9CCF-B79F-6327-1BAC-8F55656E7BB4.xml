@@ -47,7 +47,7 @@
 <Attribute name="cruise_dep_arr" id="0EF83DBB-6F0A-6984-A02B-03DB54094BD3">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 10:53:01 UTC</createdTime>
-<commentInRDBMS><![CDATA[Cruise Departure Arrival Status, Arrive-Arrive, Depart-Depart]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[Cruise Departure Arrival Status, Arrive-Arrival, Depart-Departure]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
@@ -58,8 +58,8 @@
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>6</dataTypeSize>
 <listOfValues>
-<valueDef value="Arrive" description="Arrive"/>
-<valueDef value="Depart" description="Depart"/>
+<valueDef value="Arrive" description="Arrival"/>
+<valueDef value="Depart" description="Departure"/>
 </listOfValues>
 <ownDataTypeParameters>6,,</ownDataTypeParameters>
 </Attribute>

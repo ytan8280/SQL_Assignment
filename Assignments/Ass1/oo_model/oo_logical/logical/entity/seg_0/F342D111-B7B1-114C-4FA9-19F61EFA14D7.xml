@@ -46,7 +46,7 @@
 <Attribute name="op_ceo_fname" id="9C1791B5-A2D7-BF95-02E7-13F94BB16133">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 06:07:53 UTC</createdTime>
-<commentInRDBMS><![CDATA[Operator Chief Excecutive Officer's first name]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[operator Chief Excecutive Officer's first name]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
@@ -61,7 +61,7 @@
 <Attribute name="op_ceo_lname" id="A83A79EC-493F-FAF1-1EBF-B8C66AC2379B">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-30 06:32:23 UTC</createdTime>
-<commentInRDBMS><![CDATA[Operator Chief Excecutive Officer's last  name]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[operator Chief Excecutive Officer's last  name]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
