@@ -59,20 +59,6 @@
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="pass_gender" id="04B9DE9A-186E-C6D9-A776-98FE4D35FCBD">
-<createdBy>yanyi</createdBy>
-<createdTime>2025-04-29 12:01:00 UTC</createdTime>
-<commentInRDBMS><![CDATA[Passenger gender]]></commentInRDBMS>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>50,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="pass_dob" id="640D52C7-4B4B-63D0-B594-AC1BAB3626B4">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 12:01:00 UTC</createdTime>
@@ -100,7 +86,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="addr_postcode" id="BC867386-F1F0-3A49-6689-6270B5E66B5C">
 <createdBy>yanyi</createdBy>
@@ -116,7 +102,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="pass_contact" id="D52E566B-B269-F8F4-BA61-B0F95C0C6111">
 <createdBy>yanyi</createdBy>
@@ -148,7 +134,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>7</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="addr_street" id="8BC3CF85-DB50-D9D7-E4E3-53D8E0D50A7A">
 <createdBy>yanyi</createdBy>
@@ -164,6 +150,22 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="gender_id" id="C24ED4A9-E04A-218A-0612-603602086A11">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 04:59:45 UTC</createdTime>
+<commentInRDBMS><![CDATA[Gender id]]></commentInRDBMS>
+<generatorID>3EB89C71-50F0-F967-5767-3D3F721C7014</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<referedAttribute>4BE49640-FD2D-37DB-1CBF-7D9EC769F784</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
