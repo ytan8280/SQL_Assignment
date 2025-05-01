@@ -50,7 +50,7 @@
 <Attribute name="board_datetime" id="72C63A49-7584-ACA7-7667-09D6C6806B99">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 06:30:35 UTC</createdTime>
-<commentInRDBMS><![CDATA[boarding date and time]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[Boarding date and time]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
@@ -74,9 +74,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypePrecision>7</dataTypePrecision>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="ship_code" id="F9E1821E-E8E4-DA39-3195-8314EA523C09">
 <createdBy>yanyi</createdBy>
@@ -92,7 +91,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>7</dataTypePrecision>
-<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
