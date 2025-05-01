@@ -15,6 +15,20 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="addr_id" id="35BF94DF-2A98-A5D5-320B-DD4CFCDA7486">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 05:06:48 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address id (surrogate PK)]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="addr_street" id="2DBC56CA-770D-B00B-1BCE-E34E0697AA0A">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 07:09:03 UTC</createdTime>
@@ -71,7 +85,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>3</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
@@ -84,9 +98,22 @@
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
+<attributeRef>35BF94DF-2A98-A5D5-320B-DD4CFCDA7486</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="BB240C68-306D-A1BC-0356-74FEBD140209" name="ADDRESS_NK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 05:10:15 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<newElementsIDs>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A,FE7F151E-2200-0652-7F6F-6C127112FD62,0C203A6E-D002-5BC6-A584-AA784573BB40,B953953F-9BFF-B25D-D2CD-98295E85D4D0</newElementsIDs>
+<usedAttributes>
+<attributeRef>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A</attributeRef>
 <attributeRef>FE7F151E-2200-0652-7F6F-6C127112FD62</attributeRef>
 <attributeRef>0C203A6E-D002-5BC6-A584-AA784573BB40</attributeRef>
-<attributeRef>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A</attributeRef>
+<attributeRef>B953953F-9BFF-B25D-D2CD-98295E85D4D0</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>
