@@ -46,15 +46,22 @@
 <Attribute name="cabin_class" id="9254096B-F130-3C39-5976-59713689C4BD">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 06:26:29 UTC</createdTime>
-<commentInRDBMS><![CDATA[Cabin class]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[Cabin class, I-Interior,O-Ocean View, B-Balcony, S-Suite]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
 </engineerTo>
+<constraintName>chk_cabinclass</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="Balcony"/>
+<valueDef value="I" description="Interior"/>
+<valueDef value="O" description="Ocean View"/>
+<valueDef value="S" description="Suite"/>
+</listOfValues>
 <ownDataTypeParameters>1,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="ship_code" id="C8F1B18F-52B8-C37E-3DC5-BEC60859AFE4">

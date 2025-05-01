@@ -55,7 +55,8 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>8</dataTypePrecision>
-<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,8,6</ownDataTypeParameters>
 </Attribute>
 <Attribute name="port_longtitude" id="088B5B09-0976-5D54-CB93-7272F171160B">
 <createdBy>yanyi</createdBy>
@@ -69,7 +70,8 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>9</dataTypePrecision>
-<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,9,6</ownDataTypeParameters>
 </Attribute>
 <Attribute name="country_code" id="618321C2-7021-4AD5-4851-01C33E555AA6">
 <createdBy>yanyi</createdBy>

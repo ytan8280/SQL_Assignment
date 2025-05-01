@@ -31,17 +31,21 @@
 <Attribute name="cruise_dep_arr" id="0EF83DBB-6F0A-6984-A02B-03DB54094BD3">
 <createdBy>yanyi</createdBy>
 <createdTime>2025-04-29 10:53:01 UTC</createdTime>
-<commentInRDBMS><![CDATA[Cruise Depart or Arrive]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[Cruise Departure Arrival Status, A-Arrive, D-Depart]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
+<constraintName>chk_cruisedeparr</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>6</dataTypeSize>
-<ownDataTypeParameters>6,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="A" description="Arrive"/>
+<valueDef value="D" description="Depart"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="cruise_id" id="3D908B81-D4F2-A890-BD53-CCE57C7AFA3F">
 <createdBy>yanyi</createdBy>
@@ -57,7 +61,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>4</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="port_code" id="6814E7A4-4513-CE4E-0378-A233D9FB4A4C">
 <createdBy>yanyi</createdBy>
@@ -73,7 +77,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>5</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

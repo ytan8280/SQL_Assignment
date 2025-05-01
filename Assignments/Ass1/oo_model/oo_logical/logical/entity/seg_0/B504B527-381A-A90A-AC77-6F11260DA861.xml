@@ -37,6 +37,7 @@
 <engineerTo>
 <item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
@@ -51,6 +52,7 @@
 <engineerTo>
 <item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
@@ -115,6 +117,21 @@
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_contact" id="D52E566B-B269-F8F4-BA61-B0F95C0C6111">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-04-30 06:26:41 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger contact phone number]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="C55DD39D-07EE-853E-25A2-22827D1BDE9E" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="pass_guardian_id" id="726B3883-0874-12C0-DAD1-316BCF675CA7">
 <createdBy>yanyi</createdBy>
