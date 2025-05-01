@@ -1,0 +1,146 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E26241DB-791F-B0F8-A54D-EEE3FD358343" name="SHIP">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>B5269B76-8F3F-26C6-F5F8-80105BA79DC4</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ship_code" id="A76D5AA5-ED8F-D0A3-25F7-6C6377C365F4">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Ship code]]></commentInRDBMS>
+<generatorID>1038D06D-37E1-384F-886A-F2693A267F28</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_name" id="4A94E3A9-D259-6B0C-E7B3-1E405800BDAD">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Ship name]]></commentInRDBMS>
+<generatorID>93DF7225-F00F-B2FC-DA8A-D0B13E616AA1</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_commisioned_date" id="FBDE9CF8-7240-6D96-3019-BCD996A299A9">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Ship commisioned date]]></commentInRDBMS>
+<generatorID>651FB289-91F5-AEA6-18CA-6703F4088880</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_tonnage" id="BA49D09E-F5CE-F3A6-2A28-71F8996401C7">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Ship tonnage]]></commentInRDBMS>
+<generatorID>37E34F0B-79C2-C448-C564-A1EA3A5A1445</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_max_guest_capacity" id="5D4F9466-AA54-FD54-04EA-6D1F554DE0B8">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Ship maximum guest capacity]]></commentInRDBMS>
+<generatorID>114AE654-F93A-A7E5-D7CC-BD4EC7B5A0C7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="op_id" id="3498514D-6662-1548-68C0-454F99DA5975">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[operator ID]]></commentInRDBMS>
+<generatorID>EE5113D1-28F1-6505-758E-66B9FE386459</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="88F21598-318F-7C86-FF2C-275B85B1B070" referredColumn="E32112C7-F751-BBA4-82A6-501EA0B7C9AB"/>
+</associations>
+</Column>
+<Column name="country_code" id="1A1746A3-0F7F-05C2-074C-82C23DC3EC73">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Country code]]></commentInRDBMS>
+<generatorID>39554C63-3963-A0B8-CE59-46C1E2F54D30</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D3863C6F-FC17-3BB1-0F5B-3071109CF19E" referredColumn="89BEF0A9-3DC0-66A1-8827-9D92412194FD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2DDAC461-4B66-72AA-DC7E-6D3AEAAFFE29" name="SHIP_PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>C49C5C27-C10F-AE1B-F986-BE1D2D804315</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A76D5AA5-ED8F-D0A3-25F7-6C6377C365F4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="875F95D4-C7BB-C6D5-8172-1F1E53851B05" name="country_ship_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>30B1E112-DB22-58FA-39B8-6AB6E8856154</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1A1746A3-0F7F-05C2-074C-82C23DC3EC73"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EE5F6F96-7899-5482-9592-6BD416B55972" name="operator_ship_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>68DBDCDB-DDD7-F7E8-AC44-64C763E28958</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3498514D-6662-1548-68C0-454F99DA5975"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

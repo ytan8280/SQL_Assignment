@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="669F13AA-BFA0-15CB-9C23-77BD8230C432" name="OPERATOR">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>F342D111-B7B1-114C-4FA9-19F61EFA14D7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="op_id" id="E32112C7-F751-BBA4-82A6-501EA0B7C9AB">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[operator ID]]></commentInRDBMS>
+<generatorID>7DDDFB4B-7ED5-B772-1103-DDADFF5DBD35</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="op_company_name" id="2FF1A5EA-4560-08D5-3F02-50D57031E3EF">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[operator company name]]></commentInRDBMS>
+<generatorID>EFD8F230-36FD-A121-F03D-3A5B4AE35A38</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="op_ceo_fname" id="07CE6E72-2288-D0BF-7B76-CC7FB731EEFF">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[operator Chief Excecutive Officer's first name]]></commentInRDBMS>
+<generatorID>9C1791B5-A2D7-BF95-02E7-13F94BB16133</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="op_ceo_lname" id="0F7EFAF5-2597-7DFD-C8CB-157292E3D579">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[operator Chief Excecutive Officer's last  name]]></commentInRDBMS>
+<generatorID>A83A79EC-493F-FAF1-1EBF-B8C66AC2379B</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8BA15163-0C0D-F874-FEA7-C22D7400E2D2" name="OPERATOR_PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>2A0A0849-557C-E852-E833-3BBF056AE2E8</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E32112C7-F751-BBA4-82A6-501EA0B7C9AB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

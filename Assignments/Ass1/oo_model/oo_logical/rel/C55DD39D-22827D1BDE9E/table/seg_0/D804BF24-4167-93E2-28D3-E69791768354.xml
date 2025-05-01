@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D804BF24-4167-93E2-28D3-E69791768354" name="ITINERARY">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>050D9CCF-B79F-6327-1BAC-8F55656E7BB4</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cruise_id" id="3955DA2A-7FE4-D39B-9913-66E7090F6EF0">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise ID]]></commentInRDBMS>
+<generatorID>3D908B81-D4F2-A890-BD53-CCE57C7AFA3F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F3151A46-9BFB-016C-E8F1-37239D2F84A1" referredColumn="36124309-3DDB-C97E-1C83-7A01FC547C3D"/>
+</associations>
+</Column>
+<Column name="itinerary_datetime" id="AC47DF36-120D-2928-5A6F-AEB266EDAD04">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Itinerary Cruise Departure or Arrival Date and Time]]></commentInRDBMS>
+<generatorID>5253742F-4415-4BEF-DC3B-B90310AC0605</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cruise_dep_arr" id="182705F9-6215-B246-29A0-06EA4D6D77C9">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise Departure Arrival Status, Arrive-Arrival, Depart-Departure]]></commentInRDBMS>
+<generatorID>0EF83DBB-6F0A-6984-A02B-03DB54094BD3</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<constraintName>chk_cruisedeparr</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>6</dataTypeSize>
+<listOfValues>
+<valueDef value="Arrive" description="Arrival"/>
+<valueDef value="Depart" description="Departure"/>
+</listOfValues>
+<ownDataTypeParameters>6,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="port_code" id="853E934B-800F-944A-8DF7-FEA5A18FD707">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Port code]]></commentInRDBMS>
+<generatorID>6814E7A4-4513-CE4E-0378-A233D9FB4A4C</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9F6596B9-66C1-DAA2-0019-11FF2B6CAFD9" referredColumn="0490F105-453B-B511-0055-BBF2936DC2B8"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="519DC4A9-3F5C-1D6C-1E32-0CDA15A5A28B" name="ITINERARY_PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>48ADDA42-02BB-9AE2-BE3C-ED5761985622</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AC47DF36-120D-2928-5A6F-AEB266EDAD04"/>
+<colUsage columnID="3955DA2A-7FE4-D39B-9913-66E7090F6EF0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="473757DA-D091-2847-EE8C-F9A457C6A529" name="cruise_itinerary_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>13CFB4FF-9D10-3AD9-32D8-886876E08264</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3955DA2A-7FE4-D39B-9913-66E7090F6EF0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E789BBB2-9644-9CCF-373C-D4E7A312A662" name="port_itinerary_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>30DB6563-5988-FA47-4DC3-C1BF3CB6B28B</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="853E934B-800F-944A-8DF7-FEA5A18FD707"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

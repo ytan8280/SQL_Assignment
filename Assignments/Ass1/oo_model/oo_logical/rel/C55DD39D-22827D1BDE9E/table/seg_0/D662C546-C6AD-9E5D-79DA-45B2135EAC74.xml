@@ -1,0 +1,142 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D662C546-C6AD-9E5D-79DA-45B2135EAC74" name="MANIFEST">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>61199142-588C-D43B-57EF-14D2AD18F491</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cruise_id" id="E229B854-9A8E-C261-AA16-D55C825FEABE">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise ID]]></commentInRDBMS>
+<generatorID>14109363-619C-F3A3-6D97-EBFD80068446</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="77279828-DB50-8EEB-AA00-564DB2392D29" referredColumn="36124309-3DDB-C97E-1C83-7A01FC547C3D"/>
+</associations>
+</Column>
+<Column name="pass_id" id="2456C162-0062-10CB-4D07-9CFB03600E55">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger id]]></commentInRDBMS>
+<generatorID>08704E0B-D906-9EB0-EFA2-425BB7D215A7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B6F0B555-6CF1-A881-F27E-7F653AAD71EC" referredColumn="35E11057-D269-2709-950F-C610C72C909A"/>
+</associations>
+</Column>
+<Column name="board_datetime" id="6DF445FA-E6D3-A516-81A8-DD2BD896A667">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Boarding date and time]]></commentInRDBMS>
+<generatorID>72C63A49-7584-ACA7-7667-09D6C6806B99</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cabin_no" id="54B68C54-77C6-8EE7-3DA6-6AC318BBE58D">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cabin number]]></commentInRDBMS>
+<generatorID>EC90634C-144F-DF0E-EFB5-FAFEF83372D1</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2DEB715C-04C7-7BEA-512A-CF94975B7B12" referredColumn="0C36956D-7FFF-563A-3056-7EB9D2698697"/>
+</associations>
+</Column>
+<Column name="ship_code" id="2F02B78F-7500-40D5-5B1F-EABFD1D9934D">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Ship code]]></commentInRDBMS>
+<generatorID>F9E1821E-E8E4-DA39-3195-8314EA523C09</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2DEB715C-04C7-7BEA-512A-CF94975B7B12" referredColumn="B4A3C71C-F72C-D873-E005-70E28DE54A02"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B296DF2A-A588-0FA8-4711-FA3470C1F4AC" name="MANIFEST_PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>B14F705D-94A0-1DD4-F689-A09D9BE27C86</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E229B854-9A8E-C261-AA16-D55C825FEABE"/>
+<colUsage columnID="2456C162-0062-10CB-4D07-9CFB03600E55"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E8EFEFC1-5697-77BC-90FF-E3FA4E9AEE41" name="cabin_manifest_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>BB7853E3-86B4-3DD8-3B0B-8140A4E1B8D6</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="54B68C54-77C6-8EE7-3DA6-6AC318BBE58D"/>
+<colUsage columnID="2F02B78F-7500-40D5-5B1F-EABFD1D9934D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6C5C4E3E-8FED-A328-A166-669E61761F1A" name="cruise_manifest_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>2D1F078A-BD45-D2FD-7F46-3A0D5A2E2D44</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E229B854-9A8E-C261-AA16-D55C825FEABE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EFF5E431-6929-7E1D-C82E-42C2F4F06A57" name="passenger_manifest_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>6149B3FA-C3FD-06FA-8866-410010ED0CD7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2456C162-0062-10CB-4D07-9CFB03600E55"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

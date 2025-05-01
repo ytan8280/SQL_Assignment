@@ -1,0 +1,120 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A22DA55B-33F0-723E-5E6F-EE79D916A487" name="ADDRESS">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>3E5FD25D-82ED-E35F-02BC-8EA1500A3517</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="addr_id" id="40C3D59B-4E96-D3FC-B461-137145B50DBC">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address id (surrogate PK)]]></commentInRDBMS>
+<generatorID>35BF94DF-2A98-A5D5-320B-DD4CFCDA7486</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="addr_street" id="50792497-A185-3563-6495-D0563F23880A">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address street]]></commentInRDBMS>
+<generatorID>2DBC56CA-770D-B00B-1BCE-E34E0697AA0A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="addr_town" id="9525E089-A7D4-7C63-43FE-0B6B8DC5A985">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address town]]></commentInRDBMS>
+<generatorID>FE7F151E-2200-0652-7F6F-6C127112FD62</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="addr_postcode" id="F953B5F1-F562-A3AF-9246-003FAA6D7EA5">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address postcode]]></commentInRDBMS>
+<generatorID>0C203A6E-D002-5BC6-A584-AA784573BB40</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="country_code" id="F32A99D6-8774-1463-70D4-FA0C05FF074E">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Country code]]></commentInRDBMS>
+<generatorID>B953953F-9BFF-B25D-D2CD-98295E85D4D0</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BB5F6230-FD04-B034-4151-D658EF1755B4" referredColumn="89BEF0A9-3DC0-66A1-8827-9D92412194FD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="ABBC4972-94DA-9E7C-F75E-4D45008CC2BC" name="ADDRESS_PK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>50CF810E-62EB-57C3-8074-8CA6CDFAE3EA</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="40C3D59B-4E96-D3FC-B461-137145B50DBC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BD62773C-DC24-AE92-5F00-8724A09CEEDD" name="ADDRESS_NK">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>BB240C68-306D-A1BC-0356-74FEBD140209</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="50792497-A185-3563-6495-D0563F23880A"/>
+<colUsage columnID="9525E089-A7D4-7C63-43FE-0B6B8DC5A985"/>
+<colUsage columnID="F953B5F1-F562-A3AF-9246-003FAA6D7EA5"/>
+<colUsage columnID="F32A99D6-8774-1463-70D4-FA0C05FF074E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B908570C-200A-5BF9-2196-8AF844800705" name="country_address_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>D560F750-B767-7F3E-97A1-D02ABB360A88</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F32A99D6-8774-1463-70D4-FA0C05FF074E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

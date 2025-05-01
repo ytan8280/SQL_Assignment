@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DBB7CA00-6942-FB30-4B6E-3152BFD34D44" containerWithKeyObject="790684E0-F43D-FC20-2167-A5B2FB84D7BF" localFKIndex="DE08E69C-B836-450B-9D42-A8C2316CCD60" name="ship_cruise_fk">
+<createdBy>yanyi</createdBy>
+<createdTime>2025-05-01 07:58:07 UTC</createdTime>
+<generatorID>5BD4B3A7-1593-C6AB-E3E8-41A0C6E75EAB</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<referredTableLongName>SHIP</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E26241DB-791F-B0F8-A54D-EEE3FD358343</referredTableID>
+<keyObject>2DDAC461-4B66-72AA-DC7E-6D3AEAAFFE29</keyObject>
+<referredKeyID>2DDAC461-4B66-72AA-DC7E-6D3AEAAFFE29</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ship_code</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
