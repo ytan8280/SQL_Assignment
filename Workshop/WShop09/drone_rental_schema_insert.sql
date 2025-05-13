@@ -290,4 +290,26 @@ INSERT INTO drone_service (
            TO_DATE('19/MAR/2025','DD/MON/YYYY'),
            3 );
 
+INSERT INTO rental (
+    rent_no,
+    rent_bond,
+    rent_out_dt,
+    rent_due_date,
+    rent_in_dt,
+    rent_returned_damaged,
+    drone_id,
+    emp_no_out,
+    emp_no_in
+) VALUES (
+    1,
+    30.22,
+    TO_DATE('19/MAR/2025','DD/MON/YYYY'),
+    TO_DATE('25/MAR/2025','DD/MON/YYYY'),
+    TO_DATE('23/MAR/2025','DD/MON/YYYY'),
+    'N',
+    100,
+    1,
+    3
+);
+
 COMMIT;
