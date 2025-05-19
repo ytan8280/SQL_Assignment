@@ -1,4 +1,4 @@
-set serveroutput on
+   set serveroutput on
 
 set echo on
 
@@ -43,6 +43,8 @@ set echo on
 --     cal_gpa(stu_nbr) as stu_gpa
 -- from STUDENT;
 
+
+--Q2
 create or replace function to_grade(
     f_enrol_mark in NUMBER
     )
@@ -66,10 +68,48 @@ create or replace function to_grade(
     END;
     /
 
-select to_grade(45) as test_n,
-        to_grade(56) as test_p,
-        to_grade(64) as test_c,
-        to_grade(71) as test_d,
-        to_grade(90) as test_hd,
-        to_grade(105) as test_null
-from dual;
+-- select to_grade(45) as test_n,
+--         to_grade(56) as test_p,
+--         to_grade(64) as test_c,
+--         to_grade(71) as test_d,
+--         to_grade(90) as test_hd,
+--         to_grade(105) as test_null
+-- from dual;
+
+
+--Q3
+create or replace trigger check_student_name before
+    insert on student
+    for each row
+begin
+    if (
+        :new.stu_fname is null
+        and :new.stu_lname is null
+    ) then
+        raise_application_error(
+            -20000,
+            'Student must have at least one name'
+        );
+    end if;
+    dbms_output.put_line('A new student'
+                         || trim(:new.stu_fname)
+                         || 'added to the student');
+end;
+/
+
+CREATE OR REPLACE TRIGGER MAINTAIN_GRADE BEFORE 
+insert OR update OF enrol_mark on enrolment
+for each row
+BEGIN
+    if :new.enrol_mark is not null and (:new.enrol_mark between 0 and 100) then
+        :new.enrol_grade := to_grade(:new.enrol_mark);
+        DBMS_OUTPUT.PUT_LINE('A new grade (' || :new.enrol_grade ||') is recorded');
+    else
+        raise_application_error(
+            -20000,
+            'incorrect mark, range should 0 to 100'
+        );
+    END IF;
+END;
+/
+
