@@ -60,7 +60,11 @@ COMMENT ON COLUMN competitor.comp_unistatus IS
 
 COMMENT ON COLUMN competitor.comp_phone IS
     'Competitor''s phone number - unique for each competitor';
-    
+
+ALTER TABLE competitor ADD CONSTRAINT competitor_pk PRIMARY KEY ( comp_no );
+
+ALTER TABLE competitor ADD CONSTRAINT competitor_nk UNIQUE ( comp_email,
+                                                             comp_phone );
 --ENTRY
 CREATE TABLE entry(
     event_id            NUMBER(6) NOT NULL,
@@ -97,6 +101,9 @@ COMMENT ON COLUMN entry.team_id IS
 COMMENT ON COLUMN entry.char_id IS
     'Charity unique identifier';
 
+ALTER TABLE entry ADD CONSTRAINT entry_pk PRIMARY KEY ( event_id,
+                                                        entry_no );
+
 --TEAM
 CREATE TABLE team(
     team_id     NUMBER(3) NOT NULL,
@@ -121,4 +128,32 @@ COMMENT ON COLUMN team.event_id IS
 COMMENT ON COLUMN team.entry_no IS
     'Entry number (unique only within an event)';
 
+ALTER TABLE team ADD CONSTRAINT team_pk PRIMARY KEY ( team_id );
+
+ALTER TABLE team ADD CONSTRAINT team_nk UNIQUE ( team_name,
+                                                 carn_date );
+
 -- Add all missing FK Constraints below here
+ALTER TABLE entry
+    ADD CONSTRAINT event_entry_fk FOREIGN KEY ( event_id )
+        REFERENCES event ( event_id );
+
+ALTER TABLE entry
+    ADD CONSTRAINT competitor_entry_fk FOREIGN KEY ( comp_no )
+        REFERENCES competitor ( comp_no );
+
+ALTER TABLE entry
+    ADD CONSTRAINT team_entry_fk FOREIGN KEY ( team_id )
+        REFERENCES team ( team_id );
+
+ALTER TABLE entry
+    ADD CONSTRAINT charity_entry_fk FOREIGN KEY ( char_id )
+        REFERENCES charity ( char_id );
+
+ALTER TABLE team
+    ADD CONSTRAINT carnival_team_fk FOREIGN KEY ( carn_date )
+        REFERENCES carnival ( carn_date );
+
+ALTER TABLE team
+    ADD CONSTRAINT entry_team_fk FOREIGN KEY ( event_id, entry_no )
+        REFERENCES entry ( event_id, entry_no );
