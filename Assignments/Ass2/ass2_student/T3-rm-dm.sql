@@ -197,7 +197,65 @@ WHERE event_id = (
 
 
 --(c)
+UPDATE entry
+SET event_id = (
+    SELECT 
+            e.event_id
+        FROM 
+            carnival c
+        JOIN event e ON c.carn_date = e.carn_date
+        JOIN eventtype et on et.eventtype_code = e.eventtype_code
+        WHERE upper(carn_name) = upper('RM WINTER SERIES CAULFIELD 2025') and upper(eventtype_desc) = upper('5 Km run')
+),
+char_id = (
+    SELECT char_id
+    FROM charity 
+    WHERE upper(char_name) = upper('Beyond Blue')
+)
+WHERE event_id = (
+    SELECT 
+            e.event_id
+        FROM 
+            carnival c
+        JOIN event e ON c.carn_date = e.carn_date
+        JOIN eventtype et on et.eventtype_code = e.eventtype_code
+        WHERE upper(carn_name) = upper('RM WINTER SERIES CAULFIELD 2025') and upper(eventtype_desc) = upper('10 Km run')
+) and entry_no = (
+    SELECT
+            e.entry_no
+        FROM entry e
+        JOIN competitor c ON e.comp_no = c.comp_no
+        WHERE upper(comp_fname) = upper('Jackson') and upper(comp_lname) = upper('Bull')
+);
 
 
 --(d)
+UPDATE entry
+SET team_id = NULL
+WHERE team_id = (
+    SELECT team_id
+    FROM TEAM
+    WHERE UPPER(team_name) = UPPER('Super Runners')
+);
 
+DELETE FROM team
+WHERE upper(team_name) = upper('Super Runners');
+
+DELETE FROM entry
+WHERE event_id = (
+    SELECT 
+            e.event_id
+        FROM 
+            carnival c
+        JOIN event e ON c.carn_date = e.carn_date
+        JOIN eventtype et on et.eventtype_code = e.eventtype_code
+        WHERE upper(carn_name) = upper('RM WINTER SERIES CAULFIELD 2025') and upper(eventtype_desc) = upper('10 Km run')
+) and entry_no = (
+    SELECT
+            e.entry_no
+        FROM entry e
+        JOIN competitor c ON e.comp_no = c.comp_no
+        WHERE upper(comp_fname) = upper('Keith') and upper(comp_lname) = upper('Rose')
+);
+
+COMMIT;
