@@ -159,3 +159,164 @@ ROLLBACK;
 --(c)
 -- Write your create procedure statement,
 -- finish it with a slash(/) followed by a blank line
+
+CREATE OR REPLACE PROCEDURE prc_entry_registration (
+    p_comp_no           IN NUMBER,
+    p_carn_name         IN VARCHAR2,
+    p_eventtype_desc    IN VARCHAR2,
+    p_team_name         IN VARCHAR2,
+    p_char_name         IN VARCHAR2,
+    p_output            OUT VARCHAR2
+) IS
+    var_carn_date       DATE;
+    var_event_id        NUMBER;
+    var_team_id         NUMBER := NULL;
+    var_char_id         NUMBER := NULL;
+    var_entry_no        NUMBER;
+    var_exists          NUMBER;
+
+BEGIN
+    SELECT carn_date INTO var_carn_date
+    FROM carnival
+    WHERE upper(carn_name) = upper(p_carn_name);
+
+    SELECT e.event_id INTO var_event_id
+    FROM event e
+    JOIN eventtype ev ON e.eventtype_code = ev.eventtype_code
+    WHERE upper(eventtype_desc) = upper(p_eventtype_desc)
+        AND carn_date = var_carn_date;
+
+    SELECT COUNT(*) INTO var_exists
+    FROM entry
+    WHERE comp_no = p_comp_no
+        AND event_id = var_event_id;
+    
+    IF var_exists > 0 THEN
+        p_output := 'Competitor already registered for this event.';
+        RETURN;
+    END IF;
+
+    SELECT NVL(MAX(entry_no), 0) + 1 INTO var_entry_no
+    FROM entry
+    WHERE event_id = var_event_id;
+
+    
+    INSERT INTO entry (event_id, entry_no, comp_no, team_id, char_id)
+    VALUES (var_event_id, var_entry_no, p_comp_no, NULL, NULL);
+
+    IF p_team_name IS NOT NULL THEN
+        BEGIN
+            SELECT team_id INTO var_team_id
+            FROM team
+            WHERE upper(team_name) = upper(p_team_name)
+                AND carn_date = var_carn_date;
+        EXCEPTION
+            WHEN NO_DATA_FOUND THEN
+                SELECT team_seq.NEXTVAL INTO var_team_id FROM dual;
+                INSERT INTO team (
+                    team_id, team_name, carn_date, event_id, entry_no
+                ) VALUES (
+                    var_team_id, p_team_name, var_carn_date, var_event_id, var_entry_no
+                );
+        END;
+
+        UPDATE entry
+        SET team_id = var_team_id
+        WHERE event_id = var_event_id AND entry_no = var_entry_no;
+    END IF;
+
+    IF p_char_name IS NOT NULL THEN
+        BEGIN 
+            SELECT char_id INTO var_char_id
+            FROM charity
+            WHERE upper(char_name) = upper(p_char_name);
+        EXCEPTION
+            WHEN NO_DATA_FOUND THEN
+                p_output := 'Charity not found: ' || p_char_name;
+                RETURN;
+        END;
+
+        UPDATE entry
+        SET char_id = var_char_id
+        WHERE event_id = var_event_id AND entry_no = var_entry_no;
+
+        INSERT INTO entry_charity (event_id, entry_no, char_id, support_percentage)
+        VALUES (var_event_id, var_entry_no, var_char_id, 100);
+    END IF;
+
+    p_output := 'Registration successful. Entry number is ' || var_entry_no;
+
+EXCEPTION
+    WHEN NO_DATA_FOUND THEN
+        p_output := 'Carnival or event not found.';
+    WHEN OTHERS THEN
+        p_output := 'Unexpected error: ' || SQLERRM;
+
+END;
+/
+
+
+-- Write Test Harness for (c)
+-- BEFORE: Check existing entries for competitor 1
+SELECT * FROM entry where comp_no = 1;
+
+-- TEST 1: Invalid competitor (e.g, doesn't exist)
+DECLARE
+    output VARCHAR2(200);
+BEGIN
+    prc_entry_registration(9999, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International', output);
+    DBMS_OUTPUT.PUT_LINE(output);
+END;
+/
+
+-- AFTER
+SELECT * FROM entry WHERE comp_no = 9999;
+
+-- TEST 2: Valid competitor, new team creation
+DECLARE
+    output VARCHAR2(200);
+BEGIN
+    prc_entry_registration(1, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International', output);
+    DBMS_OUTPUT.PUT_LINE(output);
+END;
+/
+
+SELECT * FROM entry WHERE comp_no = 1;
+SELECT * FROM team WHERE upper(team_name) = upper('Super Runners');
+
+-- TEST 3: Same team, second competitor joins as a member
+DECLARE
+    output VARCHAR2(200);
+BEGIN
+    prc_entry_registration(3, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International', output);
+    DBMS_OUTPUT.PUT_LINE(output);
+END;
+/
+
+SELECT * FROM entry WHERE comp_no = 3;
+SELECT * FROM team WHERE upper(team_name) = upper('Super Runners');
+
+-- TEST 4: Competitor tries to register with a different charity
+DECLARE
+    output VARCHAR2(200);
+BEGIN
+    prc_entry_registration(1, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Beyond Blue', output);
+    DBMS_OUTPUT.PUT_LINE(output);
+END;
+/
+
+SELECT * FROM entry WHERE comp_no = 1;
+
+-- TEST 5: Duplicate entry for same event (should not insert again)
+DECLARE
+    output VARCHAR2(200);
+BEGIN
+    prc_entry_registration(1, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International', output);
+    DBMS_OUTPUT.PUT_LINE(output);
+END;
+/
+
+SELECT * FROM entry WHERE comp_no = 1;
+
+ROLLBACK;
+
