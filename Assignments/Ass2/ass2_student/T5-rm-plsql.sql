@@ -17,85 +17,122 @@ SET ECHO ON
 --(a)
 -- Write your create function statemet,
 -- finish it with a slash(/) followed by a blank line
-CREATE OR REPLACE FUNCTION calc_elapsed_time(
-    f_entry_starttime IN DATE,
-    f_entry_finishtime IN DATE
-) RETURN DATE IS 
-    f_entry_elapsedtime DATE;
+CREATE OR REPLACE FUNCTION CALC_ELAPSED_TIME (
+    F_ENTRY_STARTTIME  IN DATE,
+    F_ENTRY_FINISHTIME IN DATE
+) RETURN DATE IS
+    F_ENTRY_ELAPSEDTIME DATE;
 BEGIN
-    f_entry_elapsedtime := TO_DATE('11-AUG-2007', 'DD-MON-YYYY') + (f_entry_finishtime - f_entry_starttime);
-    RETURN f_entry_elapsedtime;
+    F_ENTRY_ELAPSEDTIME := TO_DATE ( '11-AUG-2007', 'DD-MON-YYYY' ) + ( F_ENTRY_FINISHTIME - F_ENTRY_STARTTIME );
+    RETURN F_ENTRY_ELAPSEDTIME;
 END;
 /
 
 
 -- Write Test Harness for (a)
-INSERT INTO entry (
-    event_id,
-    entry_no,
-    entry_starttime,
-    entry_finishtime,
-    entry_elapsedtime,
-    comp_no,
-    team_id,
-    char_id
-) values (3, 6, TO_DATE('09:00:00', 'HH24:MI:SS'), TO_DATE('09:30:00', 'HH24:MI:SS'), TO_DATE('00:30:00', 'HH24:MI:SS'), 6, NULL, NULL);
+--Insert sample entries
+INSERT INTO ENTRY (
+    EVENT_ID,
+    ENTRY_NO,
+    ENTRY_STARTTIME,
+    ENTRY_FINISHTIME,
+    ENTRY_ELAPSEDTIME,
+    COMP_NO,
+    TEAM_ID,
+    CHAR_ID
+) VALUES ( 3,
+           6,
+           TO_DATE('09:00:00', 'HH24:MI:SS'),
+           TO_DATE('09:30:00', 'HH24:MI:SS'),
+           TO_DATE('00:30:00', 'HH24:MI:SS'),
+           6,
+           NULL,
+           NULL );
 
-INSERT INTO entry (
-    event_id,
-    entry_no,
-    entry_starttime,
-    entry_finishtime,
-    entry_elapsedtime,
-    comp_no,
-    team_id,
-    char_id
-) values (12, 7, TO_DATE('08:45:00', 'HH24:MI:SS'), TO_DATE('09:15:00', 'HH24:MI:SS'), TO_DATE('00:30:00', 'HH24:MI:SS'), 7, NULL, 3);
+INSERT INTO ENTRY (
+    EVENT_ID,
+    ENTRY_NO,
+    ENTRY_STARTTIME,
+    ENTRY_FINISHTIME,
+    ENTRY_ELAPSEDTIME,
+    COMP_NO,
+    TEAM_ID,
+    CHAR_ID
+) VALUES ( 12,
+           7,
+           TO_DATE('08:45:00', 'HH24:MI:SS'),
+           TO_DATE('09:15:00', 'HH24:MI:SS'),
+           TO_DATE('00:30:00', 'HH24:MI:SS'),
+           7,
+           NULL,
+           3 );
 
-SELECT  entry_no,
-        TO_CHAR(entry_starttime, 'HH24:MI:SS') AS start_time,
-        TO_CHAR(entry_finishtime, 'HH24:MI:SS') AS finish_time,
-        TO_CHAR(calc_elapsed_time(entry_starttime, entry_finishtime), 'HH24:MI:SS') AS elapsed_time
-FROM entry
-WHERE entry_starttime IS NOT NULL
-ORDER BY entry_no;
+SELECT
+    ENTRY_NO,
+    TO_CHAR(ENTRY_STARTTIME, 'HH24:MI:SS')  AS START_TIME,
+    TO_CHAR(ENTRY_FINISHTIME, 'HH24:MI:SS') AS FINISH_TIME,
+    TO_CHAR(
+        CALC_ELAPSED_TIME(ENTRY_STARTTIME, ENTRY_FINISHTIME),
+        'HH24:MI:SS'
+    )                                       AS ELAPSED_TIME
+FROM
+    ENTRY
+WHERE
+    ENTRY_STARTTIME IS NOT NULL
+ORDER BY
+    ENTRY_NO;
 
 ROLLBACK;
 
 --(b)
 -- Write your create trigger statement,
 -- finish it with a slash(/) followed by a blank line
-CREATE OR REPLACE TRIGGER maintain_entry BEFORE
-    INSERT OR 
-        UPDATE ON entry FOR EACH ROW
-    BEGIN
-        IF :new.entry_starttime IS NOT NULL AND :new.entry_finishtime IS NOT NULL THEN
-            IF :new.entry_starttime = :new.entry_finishtime THEN
-                RAISE_APPLICATION_ERROR(-20001, 'Start time and finish time cannot be the same');
-            ELSIF :new.entry_finishtime < :new.entry_starttime THEN
-                RAISE_APPLICATION_ERROR(-20002, 'Finisih time cannot be before start time');
-            ELSE
-                :new.entry_elapsedtime := calc_elapsed_time(:new.entry_starttime, :new.entry_finishtime);
-
-                IF INSERTING THEN
-                    IF :new.entry_finishtime IS NOT NULL THEN
-                        UPDATE competitor
-                        SET comp_completed_event = comp_completed_event + 1
-                        WHERE comp_no = :new.comp_no;
-                    END IF;
-                ELSIF UPDATING THEN
-                    IF :new.entry_finishtime IS NOT NULL THEN
-                        UPDATE competitor
-                        SET comp_completed_event = comp_completed_event + 1
-                        WHERE comp_no = :new.comp_no;
-                    END IF;
-                END IF;
-                DBMS_OUTPUT.PUT_LINE('Elapsed time updated to ' || to_char(:new.entry_elapsedtime, 'HH24:MI:SS'));
-            END IF;
+CREATE OR REPLACE TRIGGER MAINTAIN_ENTRY BEFORE
+    INSERT OR UPDATE ON ENTRY
+    FOR EACH ROW
+BEGIN
+    IF
+        :NEW.ENTRY_STARTTIME IS NOT NULL
+        AND :NEW.ENTRY_FINISHTIME IS NOT NULL
+    THEN
+        IF :NEW.ENTRY_STARTTIME = :NEW.ENTRY_FINISHTIME THEN
+            RAISE_APPLICATION_ERROR(-20001, 'Start time and finish time cannot be the same');
+        ELSIF :NEW.ENTRY_FINISHTIME < :NEW.ENTRY_STARTTIME THEN
+            RAISE_APPLICATION_ERROR(-20002, 'Finish time cannot be before start time');
         ELSE
-            :new.entry_elapsedtime := NULL;
+            :NEW.ENTRY_ELAPSEDTIME := CALC_ELAPSED_TIME(:NEW.ENTRY_STARTTIME,
+                                                        :NEW.ENTRY_FINISHTIME);
+
+            IF INSERTING THEN
+                IF :NEW.ENTRY_FINISHTIME IS NOT NULL THEN
+                    UPDATE COMPETITOR
+                    SET
+                        COMP_COMPLETED_EVENT = COMP_COMPLETED_EVENT + 1
+                    WHERE
+                        COMP_NO = :NEW.COMP_NO;
+
+                END IF;
+
+            ELSIF UPDATING THEN
+                IF :NEW.ENTRY_FINISHTIME IS NOT NULL THEN
+                    UPDATE COMPETITOR
+                    SET
+                        COMP_COMPLETED_EVENT = COMP_COMPLETED_EVENT + 1
+                    WHERE
+                        COMP_NO = :NEW.COMP_NO;
+
+                END IF;
+            END IF;
+
+            DBMS_OUTPUT.PUT_LINE('Elapsed time updated to '
+                                 || TO_CHAR(:NEW.ENTRY_ELAPSEDTIME,
+                                            'HH24:MI:SS'));
         END IF;
-    END;
+
+    ELSE
+        :NEW.ENTRY_ELAPSEDTIME := NULL;
+    END IF;
+END;
 /
 
 
@@ -103,31 +140,37 @@ CREATE OR REPLACE TRIGGER maintain_entry BEFORE
 
 -- Before insert: SHow existing entries for competitor 1
 SELECT
-    entry_no,
-    event_id,
-    comp_no,
-    to_char(entry_starttime, 'HH24:MI:SS') AS start_time,
-    to_char(entry_finishtime, 'HH24:MI:SS') AS finish_time,
-    to_char(entry_elapsedtime, 'HH24:MI:SS') AS elapsed_time
-FROM 
-    entry
-WHERE
-    comp_no = 1;
-
-SELECT 
-    comp_no,
-    comp_completed_event
+    ENTRY_NO,
+    EVENT_ID,
+    COMP_NO,
+    TO_CHAR(ENTRY_STARTTIME, 'HH24:MI:SS')   AS START_TIME,
+    TO_CHAR(ENTRY_FINISHTIME, 'HH24:MI:SS')  AS FINISH_TIME,
+    TO_CHAR(ENTRY_ELAPSEDTIME, 'HH24:MI:SS') AS ELAPSED_TIME
 FROM
-    competitor
-WHERE 
-    comp_no = 1;
+    ENTRY
+WHERE
+    COMP_NO = 1;
 
-DECLARE
-    output VARCHAR2(200);
+SELECT
+    COMP_NO,
+    COMP_COMPLETED_EVENT
+FROM
+    COMPETITOR
+WHERE
+    COMP_NO = 1;
+
 BEGIN
-    INSERT INTO entry (entry_no, event_id, comp_no, entry_starttime, entry_finishtime)
-    VALUES (999, 1, 1, to_date('09:00:00', 'HH24:MI:SS'), to_date('09:30:00', 'HH24:MI:SS'));
-    COMMIT;
+    INSERT INTO ENTRY (
+        ENTRY_NO,
+        EVENT_ID,
+        COMP_NO,
+        ENTRY_STARTTIME,
+        ENTRY_FINISHTIME
+    ) VALUES ( 999,
+               1,
+               1,
+               TO_DATE('09:30:00', 'HH24:MI:SS'),
+               TO_DATE('10:00:00', 'HH24:MI:SS') );
 
     DBMS_OUTPUT.PUT_LINE('Inserted entry with elapsed time calculated');
 END;
@@ -135,24 +178,136 @@ END;
 
 -- After insert: Check if trigger worked (elapsed time)
 SELECT
-    entry_no,
-    event_id,
-    comp_no,
-    to_char(entry_starttime, 'HH24:MI:SS') AS start_time,
-    to_char(entry_finishtime, 'HH24:MI:SS') AS finish_time,
-    to_char(entry_elapsedtime, 'HH24:MI:SS') AS elapsed_time
-FROM 
-    entry
-WHERE
-    comp_no = 1;
-
-SELECT 
-    comp_no,
-    comp_completed_event
+    ENTRY_NO,
+    EVENT_ID,
+    COMP_NO,
+    TO_CHAR(ENTRY_STARTTIME, 'HH24:MI:SS')   AS START_TIME,
+    TO_CHAR(ENTRY_FINISHTIME, 'HH24:MI:SS')  AS FINISH_TIME,
+    TO_CHAR(ENTRY_ELAPSEDTIME, 'HH24:MI:SS') AS ELAPSED_TIME
 FROM
-    competitor
-WHERE 
-    comp_no = 1;
+    ENTRY
+WHERE
+    ENTRY_NO = 999;
+
+SELECT
+    COMP_NO,
+    COMP_COMPLETED_EVENT
+FROM
+    COMPETITOR
+WHERE
+    COMP_NO = 1;
+
+-- Test trigger: update finish time – success
+BEGIN
+    UPDATE ENTRY
+    SET
+        ENTRY_FINISHTIME = TO_DATE('10:15:00', 'HH24:MI:SS')
+    WHERE
+        ENTRY_NO = 999;
+
+END;
+/
+
+-- After value: confirm new elapsed time and increment
+SELECT
+    ENTRY_NO,
+    TO_CHAR(ENTRY_ELAPSEDTIME, 'HH24:MI:SS') AS ELAPSED_TIME
+FROM
+    ENTRY
+WHERE
+    ENTRY_NO = 999;
+
+SELECT
+    COMP_NO,
+    COMP_COMPLETED_EVENT
+FROM
+    COMPETITOR
+WHERE
+    COMP_NO = 1;
+
+-- Test trigger: insert with start = finish – error
+BEGIN
+    INSERT INTO ENTRY (
+        ENTRY_NO,
+        EVENT_ID,
+        COMP_NO,
+        ENTRY_STARTTIME,
+        ENTRY_FINISHTIME
+    ) VALUES ( 2001,
+               1,
+               1,
+               TO_DATE('09:30:00', 'HH24:MI:SS'),
+               TO_DATE('09:30:00', 'HH24:MI:SS') );
+
+END;
+/
+
+-- Test trigger: insert with finish before start – error
+BEGIN
+    INSERT INTO ENTRY (
+        ENTRY_NO,
+        EVENT_ID,
+        COMP_NO,
+        ENTRY_STARTTIME,
+        ENTRY_FINISHTIME
+    ) VALUES ( 2002,
+               1,
+               1,
+               TO_DATE('09:30:00', 'HH24:MI:SS'),
+               TO_DATE('09:00:00', 'HH24:MI:SS') );
+
+END;
+/
+
+-- Test trigger: insert with only start time – success, elapsed_time is null
+BEGIN
+    INSERT INTO ENTRY (
+        ENTRY_NO,
+        EVENT_ID,
+        COMP_NO,
+        ENTRY_STARTTIME
+    ) VALUES ( 2003,
+               1,
+               1,
+               TO_DATE('09:30:00', 'HH24:MI:SS') );
+
+END;
+/
+
+-- Test trigger: insert with no times – success, elapsed_time is null
+BEGIN
+    INSERT INTO ENTRY (
+        ENTRY_NO,
+        EVENT_ID,
+        COMP_NO
+    ) VALUES ( 2004,
+               1,
+               1 );
+
+END;
+/
+
+-- After value: check entries
+SELECT
+    ENTRY_NO,
+    TO_CHAR(ENTRY_STARTTIME, 'HH24:MI:SS')   AS START_TIME,
+    TO_CHAR(ENTRY_FINISHTIME, 'HH24:MI:SS')  AS FINISH_TIME,
+    TO_CHAR(ENTRY_ELAPSEDTIME, 'HH24:MI:SS') AS ELAPSED_TIME
+FROM
+    ENTRY
+WHERE
+    ENTRY_NO IN ( 2003, 2004 )
+ORDER BY
+    ENTRY_NO;
+
+-- After value: final check on competitor's completed events
+SELECT
+    COMP_NO,
+    COMP_COMPLETED_EVENT
+FROM
+    COMPETITOR
+WHERE
+    COMP_NO = 1;
 
 ROLLBACK;
 
@@ -160,163 +315,281 @@ ROLLBACK;
 -- Write your create procedure statement,
 -- finish it with a slash(/) followed by a blank line
 
-CREATE OR REPLACE PROCEDURE prc_entry_registration (
-    p_comp_no           IN NUMBER,
-    p_carn_name         IN VARCHAR2,
-    p_eventtype_desc    IN VARCHAR2,
-    p_team_name         IN VARCHAR2,
-    p_char_name         IN VARCHAR2,
-    p_output            OUT VARCHAR2
+CREATE OR REPLACE PROCEDURE PRC_ENTRY_REGISTRATION (
+    P_COMP_NO        IN NUMBER,
+    P_CARN_NAME      IN VARCHAR2,
+    P_EVENTTYPE_DESC IN VARCHAR2,
+    P_TEAM_NAME      IN VARCHAR2,
+    P_CHAR_NAME      IN VARCHAR2,
+    P_OUTPUT         OUT VARCHAR2
 ) IS
-    var_carn_date       DATE;
-    var_event_id        NUMBER;
-    var_team_id         NUMBER := NULL;
-    var_char_id         NUMBER := NULL;
-    var_entry_no        NUMBER;
-    var_exists          NUMBER;
 
+    VAR_CARN_DATE DATE;
+    VAR_EVENT_ID    NUMBER;
+    VAR_TEAM_ID     NUMBER := NULL;
+    VAR_CHAR_ID     NUMBER := NULL;
+    VAR_ENTRY_NO    NUMBER;
+    VAR_EXISTS      NUMBER;
+    VAR_COMP_COUNT  NUMBER;
 BEGIN
-    SELECT carn_date INTO var_carn_date
-    FROM carnival
-    WHERE upper(carn_name) = upper(p_carn_name);
+    SELECT COUNT(*) INTO VAR_COMP_COUNT
+    FROM COMPETITOR
+    WHERE COMP_NO = P_COMP_NO;
 
-    SELECT e.event_id INTO var_event_id
-    FROM event e
-    JOIN eventtype ev ON e.eventtype_code = ev.eventtype_code
-    WHERE upper(eventtype_desc) = upper(p_eventtype_desc)
-        AND carn_date = var_carn_date;
-
-    SELECT COUNT(*) INTO var_exists
-    FROM entry
-    WHERE comp_no = p_comp_no
-        AND event_id = var_event_id;
-    
-    IF var_exists > 0 THEN
-        p_output := 'Competitor already registered for this event.';
+    IF VAR_COMP_COUNT = 0 THEN
+        P_OUTPUT := 'Invalid competitor: Competitor number ' || P_COMP_NO || ' not found.';
         RETURN;
     END IF;
 
-    SELECT NVL(MAX(entry_no), 0) + 1 INTO var_entry_no
-    FROM entry
-    WHERE event_id = var_event_id;
+    SELECT
+        CARN_DATE
+    INTO VAR_CARN_DATE
+    FROM
+        CARNIVAL
+    WHERE
+        UPPER(CARN_NAME) = UPPER(P_CARN_NAME);
 
+    SELECT
+        E.EVENT_ID
+    INTO VAR_EVENT_ID
+    FROM
+             EVENT E
+        JOIN EVENTTYPE EV ON E.EVENTTYPE_CODE = EV.EVENTTYPE_CODE
+    WHERE
+            UPPER(EVENTTYPE_DESC) = UPPER(P_EVENTTYPE_DESC)
+        AND CARN_DATE = VAR_CARN_DATE;
+
+    SELECT
+        COUNT(*)
+    INTO VAR_EXISTS
+    FROM
+        ENTRY
+    WHERE
+            COMP_NO = P_COMP_NO
+        AND EVENT_ID = VAR_EVENT_ID;
+
+    IF VAR_EXISTS > 0 THEN
+        P_OUTPUT := 'Competitor already registered for this event.';
+        RETURN;
+    END IF;
     
-    INSERT INTO entry (event_id, entry_no, comp_no, team_id, char_id)
-    VALUES (var_event_id, var_entry_no, p_comp_no, NULL, NULL);
+    SELECT
+        NVL(
+            MAX(ENTRY_NO),
+            0
+        ) + 1
+    INTO VAR_ENTRY_NO
+    FROM
+        ENTRY
+    WHERE
+        EVENT_ID = VAR_EVENT_ID;
 
-    IF p_team_name IS NOT NULL THEN
+    INSERT INTO ENTRY (
+        EVENT_ID,
+        ENTRY_NO,
+        COMP_NO,
+        TEAM_ID,
+        CHAR_ID
+    ) VALUES ( VAR_EVENT_ID,
+               VAR_ENTRY_NO,
+               P_COMP_NO,
+               NULL,
+               NULL );
+
+    IF P_TEAM_NAME IS NOT NULL THEN
         BEGIN
-            SELECT team_id INTO var_team_id
-            FROM team
-            WHERE upper(team_name) = upper(p_team_name)
-                AND carn_date = var_carn_date;
+            SELECT
+                TEAM_ID
+            INTO VAR_TEAM_ID
+            FROM
+                TEAM
+            WHERE
+                    UPPER(TEAM_NAME) = UPPER(P_TEAM_NAME)
+                AND CARN_DATE = VAR_CARN_DATE;
+
         EXCEPTION
             WHEN NO_DATA_FOUND THEN
-                SELECT team_seq.NEXTVAL INTO var_team_id FROM dual;
-                INSERT INTO team (
-                    team_id, team_name, carn_date, event_id, entry_no
-                ) VALUES (
-                    var_team_id, p_team_name, var_carn_date, var_event_id, var_entry_no
-                );
+                SELECT
+                    TEAM_SEQ.NEXTVAL
+                INTO VAR_TEAM_ID
+                FROM
+                    DUAL;
+
+                INSERT INTO TEAM (
+                    TEAM_ID,
+                    TEAM_NAME,
+                    CARN_DATE,
+                    EVENT_ID,
+                    ENTRY_NO
+                ) VALUES ( VAR_TEAM_ID,
+                           P_TEAM_NAME,
+                           VAR_CARN_DATE,
+                           VAR_EVENT_ID,
+                           VAR_ENTRY_NO );
+
         END;
 
-        UPDATE entry
-        SET team_id = var_team_id
-        WHERE event_id = var_event_id AND entry_no = var_entry_no;
+        UPDATE ENTRY
+        SET
+            TEAM_ID = VAR_TEAM_ID
+        WHERE
+                EVENT_ID = VAR_EVENT_ID
+            AND ENTRY_NO = VAR_ENTRY_NO;
+
     END IF;
 
-    IF p_char_name IS NOT NULL THEN
-        BEGIN 
-            SELECT char_id INTO var_char_id
-            FROM charity
-            WHERE upper(char_name) = upper(p_char_name);
+    IF P_CHAR_NAME IS NOT NULL THEN
+        BEGIN
+            SELECT
+                CHAR_ID
+            INTO VAR_CHAR_ID
+            FROM
+                CHARITY
+            WHERE
+                UPPER(CHAR_NAME) = UPPER(P_CHAR_NAME);
+
         EXCEPTION
             WHEN NO_DATA_FOUND THEN
-                p_output := 'Charity not found: ' || p_char_name;
+                P_OUTPUT := 'Charity not found: ' || P_CHAR_NAME;
                 RETURN;
         END;
 
-        UPDATE entry
-        SET char_id = var_char_id
-        WHERE event_id = var_event_id AND entry_no = var_entry_no;
+        UPDATE ENTRY
+        SET
+            CHAR_ID = VAR_CHAR_ID
+        WHERE
+                EVENT_ID = VAR_EVENT_ID
+            AND ENTRY_NO = VAR_ENTRY_NO;
 
-        INSERT INTO entry_charity (event_id, entry_no, char_id, support_percentage)
-        VALUES (var_event_id, var_entry_no, var_char_id, 100);
+        INSERT INTO ENTRY_CHARITY (
+            EVENT_ID,
+            ENTRY_NO,
+            CHAR_ID,
+            SUPPORT_PERCENTAGE
+        ) VALUES ( VAR_EVENT_ID,
+                   VAR_ENTRY_NO,
+                   VAR_CHAR_ID,
+                   100 );
+
     END IF;
 
-    p_output := 'Registration successful. Entry number is ' || var_entry_no;
-
+    P_OUTPUT := 'Registration successful. Entry number is ' || VAR_ENTRY_NO;
 EXCEPTION
     WHEN NO_DATA_FOUND THEN
-        p_output := 'Carnival or event not found.';
+        P_OUTPUT := 'Carnival or event not found.';
     WHEN OTHERS THEN
-        p_output := 'Unexpected error: ' || SQLERRM;
-
+        P_OUTPUT := 'Unexpected error: ' || SQLERRM;
 END;
 /
 
 
 -- Write Test Harness for (c)
 -- BEFORE: Check existing entries for competitor 1
-SELECT * FROM entry where comp_no = 1;
+SELECT
+    *
+FROM
+    ENTRY
+WHERE
+    COMP_NO = 1;
 
 -- TEST 1: Invalid competitor (e.g, doesn't exist)
 DECLARE
-    output VARCHAR2(200);
+    OUTPUT VARCHAR2(200);
 BEGIN
-    prc_entry_registration(9999, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International', output);
-    DBMS_OUTPUT.PUT_LINE(output);
+    PRC_ENTRY_REGISTRATION(9999, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International',
+                           OUTPUT);
+    DBMS_OUTPUT.PUT_LINE(OUTPUT);
 END;
 /
 
 -- AFTER
-SELECT * FROM entry WHERE comp_no = 9999;
+SELECT
+    *
+FROM
+    ENTRY
+WHERE
+    COMP_NO = 9999;
 
 -- TEST 2: Valid competitor, new team creation
 DECLARE
-    output VARCHAR2(200);
+    OUTPUT VARCHAR2(200);
 BEGIN
-    prc_entry_registration(1, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International', output);
-    DBMS_OUTPUT.PUT_LINE(output);
+    PRC_ENTRY_REGISTRATION(1, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International',
+                           OUTPUT);
+    DBMS_OUTPUT.PUT_LINE(OUTPUT);
 END;
 /
 
-SELECT * FROM entry WHERE comp_no = 1;
-SELECT * FROM team WHERE upper(team_name) = upper('Super Runners');
+SELECT
+    *
+FROM
+    ENTRY
+WHERE
+    COMP_NO = 1;
+
+SELECT
+    *
+FROM
+    TEAM
+WHERE
+    UPPER(TEAM_NAME) = UPPER('Super Runners');
 
 -- TEST 3: Same team, second competitor joins as a member
 DECLARE
-    output VARCHAR2(200);
+    OUTPUT VARCHAR2(200);
 BEGIN
-    prc_entry_registration(3, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International', output);
-    DBMS_OUTPUT.PUT_LINE(output);
+    PRC_ENTRY_REGISTRATION(3, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International',
+                           OUTPUT);
+    DBMS_OUTPUT.PUT_LINE(OUTPUT);
 END;
 /
 
-SELECT * FROM entry WHERE comp_no = 3;
-SELECT * FROM team WHERE upper(team_name) = upper('Super Runners');
+SELECT
+    *
+FROM
+    ENTRY
+WHERE
+    COMP_NO = 3;
+
+SELECT
+    *
+FROM
+    TEAM
+WHERE
+    UPPER(TEAM_NAME) = UPPER('Super Runners');
 
 -- TEST 4: Competitor tries to register with a different charity
 DECLARE
-    output VARCHAR2(200);
+    OUTPUT VARCHAR2(200);
 BEGIN
-    prc_entry_registration(1, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Beyond Blue', output);
-    DBMS_OUTPUT.PUT_LINE(output);
+    PRC_ENTRY_REGISTRATION(1, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Beyond Blue',
+                           OUTPUT);
+    DBMS_OUTPUT.PUT_LINE(OUTPUT);
 END;
 /
 
-SELECT * FROM entry WHERE comp_no = 1;
+SELECT
+    *
+FROM
+    ENTRY
+WHERE
+    COMP_NO = 1;
 
 -- TEST 5: Duplicate entry for same event (should not insert again)
 DECLARE
-    output VARCHAR2(200);
+    OUTPUT VARCHAR2(200);
 BEGIN
-    prc_entry_registration(1, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International', output);
-    DBMS_OUTPUT.PUT_LINE(output);
+    PRC_ENTRY_REGISTRATION(1, 'RM WINTER SERIES CAULFIELD 2025', '5 km Run', 'Super Runners', 'Amnesty International',
+                           OUTPUT);
+    DBMS_OUTPUT.PUT_LINE(OUTPUT);
 END;
 /
 
-SELECT * FROM entry WHERE comp_no = 1;
+SELECT
+    *
+FROM
+    ENTRY
+WHERE
+    COMP_NO = 1;
 
 ROLLBACK;
-
