@@ -51,6 +51,30 @@ SELECT
         )
     FORMAT JSON )
     || ','
+FROM team t
+
+JOIN entry leader_entry ON t.event_id = leader_entry.event_id AND t.entry_no = leader_entry.entry_no
+JOIN competitor comp_lead ON leader_entry.comp_no = comp_lead.comp_no
+
+JOIN event ev ON leader_entry.event_id = ev.event_id
+JOIN carnival c ON ev.carn_date = c.carn_date
+
+JOIN entry e ON e.team_id = t.team_id
+JOIN competitor comp ON e.comp_no = comp.comp_no
+JOIN event ev2 ON e.event_id = ev2.event_id
+JOIN eventtype et ON ev2.eventtype_code = et.eventtype_code
+
+GROUP BY
+    t.team_id,
+    c.carn_name,
+    c.carn_date,
+    t.team_name,
+    comp_lead.comp_fname,
+    comp_lead.comp_lname,
+    comp_lead.comp_phone,
+    comp_lead.comp_email
+ORDER BY t.team_id;
+
 
 
 
