@@ -65,6 +65,11 @@ ALTER TABLE competitor ADD CONSTRAINT competitor_pk PRIMARY KEY ( comp_no );
 
 ALTER TABLE competitor ADD CONSTRAINT competitor_nk UNIQUE ( comp_email,
                                                              comp_phone );
+
+ALTER TABLE competitor ADD CONSTRAINT chk_compgender CHECK ( comp_gender IN ( 'M', 'F', 'U'));
+
+ALTER TABLE competitor ADD CONSTRAINT chk_unistatus CHECK ( comp_unistatus IN ( 'Y', 'N'));
+
 --ENTRY
 CREATE TABLE entry(
     event_id            NUMBER(6) NOT NULL,
