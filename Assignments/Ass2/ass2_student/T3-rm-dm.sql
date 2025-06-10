@@ -31,7 +31,7 @@ INSERT INTO competitor (
 ) VALUES ( competitor_seq.NEXTVAL,
             'Keith',
             'Rose',
-            'F',
+            'M',
             TO_DATE('11/FEB/2003','DD/MON/YYYY'),
             'keithrose0281@student.monash.edu',
             'Y',
@@ -56,7 +56,15 @@ INSERT INTO entry (
         JOIN eventtype et on et.eventtype_code = e.eventtype_code
         WHERE upper(carn_name) = upper('RM WINTER SERIES CAULFIELD 2025') and upper(eventtype_desc) = upper('10 Km run')
     ),
-    12,
+    (
+        SELECT NVL(MAX(entry_no), 0) + 1
+        FROM 
+            entry e
+        JOIN event ev ON e.event_id = ev.event_id
+        JOIN carnival c ON ev.carn_date = c.carn_date 
+        JOIN eventtype et on et.eventtype_code = ev.eventtype_code
+        WHERE upper(carn_name) = upper('RM WINTER SERIES CAULFIELD 2025') and upper(eventtype_desc) = upper('10 Km run')
+    ),
     NULL,
     NULL,
     NULL,
@@ -108,7 +116,15 @@ INSERT INTO entry (
         JOIN eventtype et on et.eventtype_code = e.eventtype_code
         WHERE upper(carn_name) = upper('RM WINTER SERIES CAULFIELD 2025') and upper(eventtype_desc) = upper('10 Km run')
     ),
-    13,
+    (
+        SELECT NVL(MAX(entry_no), 0) + 1
+        FROM 
+            entry e
+        JOIN event ev ON e.event_id = ev.event_id
+        JOIN carnival c ON ev.carn_date = c.carn_date 
+        JOIN eventtype et on et.eventtype_code = ev.eventtype_code
+        WHERE upper(carn_name) = upper('RM WINTER SERIES CAULFIELD 2025') and upper(eventtype_desc) = upper('10 Km run')
+    ),
     NULL,
     NULL,
     NULL,
@@ -155,7 +171,7 @@ INSERT INTO team(
             e.entry_no
         FROM entry e
         JOIN competitor c ON e.comp_no = c.comp_no
-        WHERE upper(comp_fname) = upper('Keith') and upper(comp_lname) = upper('Rose')
+        WHERE upper(comp_fname) = upper('Keith') and upper(comp_lname) = upper('Rose') and comp_phone = '0422141112'
     )
     );
 
@@ -174,7 +190,7 @@ WHERE event_id = (
             e.entry_no
         FROM entry e
         JOIN competitor c ON e.comp_no = c.comp_no
-        WHERE upper(comp_fname) = upper('Keith') and upper(comp_lname) = upper('Rose')
+        WHERE upper(comp_fname) = upper('Keith') and upper(comp_lname) = upper('Rose') and comp_phone = '0422141112'
 );
 
 UPDATE entry
@@ -192,7 +208,7 @@ WHERE event_id = (
             e.entry_no
         FROM entry e
         JOIN competitor c ON e.comp_no = c.comp_no
-        WHERE upper(comp_fname) = upper('Jackson') and upper(comp_lname) = upper('Bull')
+        WHERE upper(comp_fname) = upper('Jackson') and upper(comp_lname) = upper('Bull') and comp_phone = '0422412524'
 );
 
 
@@ -225,7 +241,7 @@ WHERE event_id = (
             e.entry_no
         FROM entry e
         JOIN competitor c ON e.comp_no = c.comp_no
-        WHERE upper(comp_fname) = upper('Jackson') and upper(comp_lname) = upper('Bull')
+        WHERE upper(comp_fname) = upper('Jackson') and upper(comp_lname) = upper('Bull') and comp_phone = '0422412524'
 );
 
 
@@ -255,7 +271,7 @@ WHERE event_id = (
             e.entry_no
         FROM entry e
         JOIN competitor c ON e.comp_no = c.comp_no
-        WHERE upper(comp_fname) = upper('Keith') and upper(comp_lname) = upper('Rose')
+        WHERE upper(comp_fname) = upper('Keith') and upper(comp_lname) = upper('Rose') and comp_phone = '0422141112'
 );
 
 COMMIT;
