@@ -231,6 +231,18 @@ db.team_record.find();
 // PLEASE PLACE REQUIRED MONGODB COMMAND/S FOR THIS PART HERE
 // ENSURE that your query is formatted and has a semicolon
 // (;) at the end of this answer
+db.team_record.find(
+  {
+    "team_members.event_type": { "$in": ["5 Km Run", "10 Km Run"] }
+  },
+  {
+    "_id": 0,
+    "carn_date": 1,
+    "carn_name": 1,
+    "team_name": 1,
+    "team_leader.name": 1
+  }
+);
 
 
 // (d)
@@ -240,11 +252,83 @@ db.team_record.find();
 
 
 // (i) Add new team
+db.team_record.insertOne({
+  "_id": 6,
+  "carn_name": "RM WINTER SERIES CAULFIELD 2025",
+  "carn_date": "29-Jun-2025",
+  "team_name": "The Great Runners",
+  "team_leader": {
+      "name": "Jackson Bull",
+      "phone": "0422412524",
+      "email": "jacksonbull2671@student.monash.edu"
+  },
+  "team_no_of_members": 1,
+  "team_members": [
+      {
+          "competitor_name": "Jackson Bull",
+          "competitor_phone": "0422412524",
+          "event_type": "5 Km Run",
+          "entry_no": 3,
+          "starttime": "-",
+          "finishtime": "-",
+          "elapsedtime": "-"
+      }
+  ]
+});
+
 
 // Illustrate/confirm changes made
+db.team_record.find(
+  {
+    "team_name": "The Great Runners"
+  },
+  {
+    "_id": 0,
+    "carn_date": 1,
+    "carn_name": 1,
+    "team_name": 1,
+    "team_leader.name": 1,
+    "team_no_of_members": 1,
+    "team_members": 1
+  }
+);
 
 
 // (ii) Add new team member
+db.team_record.updateOne(
+  {
+    "team_name": "The Great Runners"
+  },
+  {
+    "$push": {
+      "team_members": {
+        "competitor_name": "Steve Bull",
+        "competitor_phone": "0422251427",
+        "event_type": "10 Km Run",
+        "entry_no": 2,
+        "starttime": "-",
+        "finishtime": "-",
+        "elapsedtime": "-"
+      }
+    },
+    "$inc": { "team_no_of_members": 1 }
+  }
+);
 
 
 // Illustrate/confirm changes made
+db.team_record.find(
+  {
+    "team_name": "The Great Runners"
+  },
+  {
+    "_id": 0,
+    "carn_date": 1,
+    "carn_name": 1,
+    "team_name": 1,
+    "team_leader.name": 1,
+    "team_no_of_members": 1,
+    "team_members": 1
+  }
+);
+
