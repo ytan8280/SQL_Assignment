@@ -229,6 +229,7 @@ update entry
        and comp_phone = '0422412524'
 );
 
+commit;
 
 --(c)
 update entry
@@ -267,6 +268,7 @@ update entry
        and comp_phone = '0422412524'
 );
 
+commit;
 
 --(d)
 update entry

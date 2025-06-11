@@ -9,10 +9,6 @@
 
 */
 
-   SET SERVEROUTPUT ON
-
-SET ECHO ON
-
 
 --(a)
 -- Write your create function statemet,

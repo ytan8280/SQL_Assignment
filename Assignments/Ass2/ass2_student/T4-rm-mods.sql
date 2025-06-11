@@ -34,6 +34,8 @@ select *
   from competitor
  order by comp_no;
 
+commit;
+
 --(b)
 drop table entry_charity cascade constraints purge;
 
