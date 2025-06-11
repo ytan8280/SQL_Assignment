@@ -32,6 +32,7 @@ SELECT *
 FROM competitor
 ORDER BY comp_no;
 
+COMMIT;
 
 --(b)
 DROP TABLE entry_charity CASCADE CONSTRAINTS PURGE;
