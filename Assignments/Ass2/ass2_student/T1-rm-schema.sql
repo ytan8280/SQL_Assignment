@@ -63,7 +63,7 @@ COMMENT ON COLUMN competitor.comp_phone IS
 
 ALTER TABLE competitor ADD CONSTRAINT competitor_pk PRIMARY KEY ( comp_no );
 
-ALTER TABLE competitor ADD CONSTRAINT competitor_nk UNIQUE ( comp_email,
+ALTER TABLE competitor ADD CONSTRAINT uq_competitor UNIQUE ( comp_email,
                                                              comp_phone );
 
 ALTER TABLE competitor ADD CONSTRAINT chk_compgender CHECK ( comp_gender IN ( 'M', 'F', 'U'));
@@ -135,7 +135,7 @@ COMMENT ON COLUMN team.entry_no IS
 
 ALTER TABLE team ADD CONSTRAINT team_pk PRIMARY KEY ( team_id );
 
-ALTER TABLE team ADD CONSTRAINT team_nk UNIQUE ( team_name,
+ALTER TABLE team ADD CONSTRAINT uq_team UNIQUE ( team_name,
                                                  carn_date );
 
 -- Add all missing FK Constraints below here
